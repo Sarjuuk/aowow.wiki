@@ -39,4 +39,4 @@ rebuilding profiler files will delete everything without a comment
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

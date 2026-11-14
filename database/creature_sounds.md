@@ -169,4 +169,4 @@ The transformanimated value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

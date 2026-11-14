@@ -17,7 +17,7 @@ The row identifier for this record.
 
 ### questId
 
-The quest identifier for this record. References [quests.id](quests.md#id).
+The quest identifier for this record. References [quests.id](quests#id).
 
 ## Indexes
 
@@ -26,8 +26,8 @@ The quest identifier for this record. References [quests.id](quests.md#id).
 
 ## Foreign keys
 
-- `id` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `id` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

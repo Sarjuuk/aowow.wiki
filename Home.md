@@ -1,3 +1,3 @@
 # Aowow wiki
 
-Start here: [Database tables](database.md).
+Start here: [Database tables](database).

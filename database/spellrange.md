@@ -72,4 +72,4 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

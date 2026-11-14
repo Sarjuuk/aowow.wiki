@@ -19,7 +19,7 @@ The row identifier for this record.
 
 ### factionId
 
-Identifier for the associated faction record. References [factions.id](factions.md#id).
+Identifier for the associated faction record. References [factions.id](factions#id).
 
 ### standing
 
@@ -36,8 +36,8 @@ The standing value stored for this record.
 
 ## Foreign keys
 
-- `id` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `id` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

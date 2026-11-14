@@ -17,7 +17,7 @@
 
 ### soundId
 
-The sound identifier for this record. References [sounds.id](sounds.md#id).
+The sound identifier for this record. References [sounds.id](sounds#id).
 
 ### subClassMask
 
@@ -29,4 +29,4 @@ Bit flags controlling sub class; interpretation depends on the consuming game-da
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

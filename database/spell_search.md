@@ -46,4 +46,4 @@ The n buff value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

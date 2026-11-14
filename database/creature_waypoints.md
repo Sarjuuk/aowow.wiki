@@ -30,7 +30,7 @@ The point value stored for this record.
 
 ### areaId
 
-The area identifier for this record. References [zones.id](zones.md#id).
+The area identifier for this record. References [zones.id](zones#id).
 
 ### floor
 
@@ -54,4 +54,4 @@ The wait value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

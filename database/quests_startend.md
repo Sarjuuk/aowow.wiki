@@ -28,7 +28,7 @@ The identifier of the entity selected by type for this record.
 
 ### questId
 
-The quest identifier for this record. References [quests.id](quests.md#id).
+The quest identifier for this record. References [quests.id](quests#id).
 
 ### method
 
@@ -44,4 +44,4 @@ Identifier for the associated event record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

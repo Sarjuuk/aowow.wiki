@@ -27,7 +27,7 @@ The row identifier for this record.
 
 ### class
 
-The class identifier for this record. References [classes.id](classes.md#id).
+The class identifier for this record. References [classes.id](classes#id).
 
 ### petTypeMask
 
@@ -47,7 +47,7 @@ The col value stored for this record.
 
 ### spell
 
-The spell identifier for this record. References [spell.id](spell.md#id).
+The spell identifier for this record. References [spell.id](spell#id).
 
 ### rank
 
@@ -61,4 +61,4 @@ The rank or ordering value for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

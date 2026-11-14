@@ -95,7 +95,7 @@ The icon name or identifier for this record.
 
 ### user
 
-The user identifier for this record. References [account.id](account.md#id).
+The user identifier for this record. References [account.id](account#id).
 
 ### name
 
@@ -107,11 +107,11 @@ The rename itr value stored for this record.
 
 ### race
 
-The race identifier for this record. References [races.id](races.md#id).
+The race identifier for this record. References [races.id](races#id).
 
 ### class
 
-The class identifier for this record. References [classes.id](classes.md#id).
+The class identifier for this record. References [classes.id](classes#id).
 
 ### level
 
@@ -215,8 +215,8 @@ The activespec value stored for this record.
 
 ## Foreign keys
 
-- `guild` references [`profiler_guild`](profiler_guild.md#id) (`id`); ON DELETE SET NULL ON UPDATE CASCADE.
+- `guild` references [`profiler_guild`](profiler_guild#id) (`id`); ON DELETE SET NULL ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

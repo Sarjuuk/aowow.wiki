@@ -22,11 +22,11 @@ The row identifier for this record.
 
 ### userId
 
-affected accountId References [account.id](account.md#id).
+affected accountId References [account.id](account#id).
 
 ### staffId
 
-executive accountId References [account.id](account.md#id).
+executive accountId References [account.id](account#id).
 
 ### typeMask
 
@@ -51,8 +51,8 @@ The reason text for this record.
 
 ## Foreign keys
 
-- `userId` references [`account`](account.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `userId` references [`account`](account#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

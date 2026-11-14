@@ -22,7 +22,7 @@ The row identifier for this record.
 
 ### owner
 
-The owner value stored for this record. References [profiler_profiles.id](profiler_profiles.md#id).
+The owner value stored for this record. References [profiler_profiles.id](profiler_profiles#id).
 
 ### name
 
@@ -34,7 +34,7 @@ The family value stored for this record.
 
 ### npc
 
-The npc value stored for this record. References [creature.id](creature.md#id).
+The npc value stored for this record. References [creature.id](creature#id).
 
 ### displayId
 
@@ -51,8 +51,8 @@ The talents value stored for this record.
 
 ## Foreign keys
 
-- `owner` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `owner` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

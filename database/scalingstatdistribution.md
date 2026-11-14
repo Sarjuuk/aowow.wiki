@@ -61,4 +61,4 @@ The maximum level for this scalingstatdistribution record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

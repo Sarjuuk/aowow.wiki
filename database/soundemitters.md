@@ -36,7 +36,7 @@ The Y coordinate for this soundemitters record.
 
 ### soundId
 
-The source DBC's sound id value for this soundemitters record. References [sounds.id](sounds.md#id).
+The source DBC's sound id value for this soundemitters record. References [sounds.id](sounds#id).
 
 ### mapId
 
@@ -48,4 +48,4 @@ The map identifier for this soundemitters record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

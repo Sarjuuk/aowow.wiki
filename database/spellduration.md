@@ -43,4 +43,4 @@ The source DBC's max duration value for this spellduration record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

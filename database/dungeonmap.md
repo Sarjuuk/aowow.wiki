@@ -55,7 +55,7 @@ The source DBC's max x value for this dungeonmap record.
 
 ### worldMapAreaId
 
-The source DBC's world map area id value for this dungeonmap record. References [zones.id](zones.md#id).
+The source DBC's world map area id value for this dungeonmap record. References [zones.id](zones#id).
 
 ## Indexes
 
@@ -63,4 +63,4 @@ The source DBC's world map area id value for this dungeonmap record. References 
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

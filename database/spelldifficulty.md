@@ -20,19 +20,19 @@
 
 ### normal10
 
-10-player normal variant spell identifier; references [spell.id](spell.md#id).
+10-player normal variant spell identifier; references [spell.id](spell#id).
 
 ### normal25
 
-25-player normal variant spell identifier; references [spell.id](spell.md#id).
+25-player normal variant spell identifier; references [spell.id](spell#id).
 
 ### heroic10
 
-10-player heroic variant spell identifier; references [spell.id](spell.md#id).
+10-player heroic variant spell identifier; references [spell.id](spell#id).
 
 ### heroic25
 
-25-player heroic variant spell identifier; references [spell.id](spell.md#id).
+25-player heroic variant spell identifier; references [spell.id](spell#id).
 
 ### mapType
 
@@ -47,4 +47,4 @@ The map type value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

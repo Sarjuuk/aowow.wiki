@@ -30,7 +30,7 @@ The slot number for this record.
 
 ### item
 
-The item identifier for this record. References [items.id](items.md#id).
+The item identifier for this record. References [items.id](items#id).
 
 ### subItem
 
@@ -60,8 +60,8 @@ These fields store the indexed gem values for indices 1 through 4.
 
 ## Foreign keys
 
-- `id` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `id` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

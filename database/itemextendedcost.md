@@ -50,7 +50,7 @@ The source DBC's req arena slot value for this itemextendedcost record.
 
 ### reqItemId[1-5]
 
-These fields store the indexed req item id values for indices 1 through 5. References [items.id](items.md#id).
+These fields store the indexed req item id values for indices 1 through 5. References [items.id](items#id).
 
 ### itemCount[1-5]
 
@@ -66,4 +66,4 @@ The source DBC's req personal rating value for this itemextendedcost record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

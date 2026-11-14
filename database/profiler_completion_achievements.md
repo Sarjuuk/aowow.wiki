@@ -18,7 +18,7 @@ The row identifier for this record.
 
 ### achievementId
 
-Identifier for the associated achievement record. References [achievement.id](achievement.md#id).
+Identifier for the associated achievement record. References [achievement.id](achievement#id).
 
 ### date
 
@@ -31,8 +31,8 @@ The date or timestamp for this record.
 
 ## Foreign keys
 
-- `id` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `id` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

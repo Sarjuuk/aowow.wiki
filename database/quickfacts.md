@@ -39,4 +39,4 @@ Markdown formated
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

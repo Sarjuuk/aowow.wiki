@@ -43,7 +43,7 @@ The category identifier for this record.
 
 ### classId
 
-The class identifier for this record. References [classes.id](classes.md#id).
+The class identifier for this record. References [classes.id](classes#id).
 
 ### specId
 
@@ -91,7 +91,7 @@ The views value stored for this record.
 
 ### userId
 
-The owning account identifier for this record. References [account.id](account.md#id).
+The owning account identifier for this record. References [account.id](account#id).
 
 ### date
 
@@ -99,7 +99,7 @@ The date or timestamp for this record.
 
 ### approveUserId
 
-Identifier for the associated approve user record. References [account.id](account.md#id).
+Identifier for the associated approve user record. References [account.id](account#id).
 
 ### approveDate
 
@@ -107,7 +107,7 @@ The approve date value stored for this record.
 
 ### deleteUserId
 
-Identifier for the associated delete user record. References [account.id](account.md#id).
+Identifier for the associated delete user record. References [account.id](account#id).
 
 ### deleteData
 
@@ -119,4 +119,4 @@ The delete data value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

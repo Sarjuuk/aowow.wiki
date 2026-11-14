@@ -45,11 +45,11 @@ see defines.php for flags
 
 ### iconId
 
-The icon identifier for this record. References [icons.id](icons.md#id).
+The icon identifier for this record. References [icons.id](icons#id).
 
 ### itemId
 
-The item identifier for this record. References [items.id](items.md#id).
+The item identifier for this record. References [items.id](items#id).
 
 ### cap
 
@@ -76,4 +76,4 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

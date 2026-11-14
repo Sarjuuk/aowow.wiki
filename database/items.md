@@ -180,7 +180,7 @@ The row identifier for this record.
 
 ### class
 
-The class identifier for this record. References [classes.id](classes.md#id).
+The class identifier for this record. References [classes.id](classes#id).
 
 ### classBak
 
@@ -218,7 +218,7 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ### iconId
 
-The icon identifier for this record. References [icons.id](icons.md#id).
+The icon identifier for this record. References [icons.id](icons#id).
 
 ### displayId
 
@@ -395,7 +395,7 @@ The ranged mod range value stored for this record.
 
 ### spellId[1-5]
 
-These fields store the indexed spell id values for indices 1 through 5. References [spell.id](spell.md#id).
+These fields store the indexed spell id values for indices 1 through 5. References [spell.id](spell#id).
 
 ### spellTrigger[1-5]
 
@@ -531,19 +531,19 @@ The maximum money loot allowed for this record.
 
 ### pickUpSoundId
 
-Identifier for the associated pick up sound record. References [sounds.id](sounds.md#id).
+Identifier for the associated pick up sound record. References [sounds.id](sounds#id).
 
 ### dropDownSoundId
 
-Identifier for the associated drop down sound record. References [sounds.id](sounds.md#id).
+Identifier for the associated drop down sound record. References [sounds.id](sounds#id).
 
 ### sheatheSoundId
 
-Identifier for the associated sheathe sound record. References [sounds.id](sounds.md#id).
+Identifier for the associated sheathe sound record. References [sounds.id](sounds#id).
 
 ### unsheatheSoundId
 
-Identifier for the associated unsheathe sound record. References [sounds.id](sounds.md#id).
+Identifier for the associated unsheathe sound record. References [sounds.id](sounds#id).
 
 ### flagsCustom
 
@@ -578,4 +578,4 @@ Bit flags controlling custom; interpretation depends on the consuming game-data 
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

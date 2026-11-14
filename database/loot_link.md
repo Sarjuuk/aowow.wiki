@@ -20,11 +20,11 @@
 
 ### npcId
 
-Identifier for the associated npc record. References [creature.id](creature.md#id).
+Identifier for the associated npc record. References [creature.id](creature#id).
 
 ### objectId
 
-The game-object identifier for this record. References [objects.id](objects.md#id).
+The game-object identifier for this record. References [objects.id](objects#id).
 
 ### difficulty
 
@@ -45,4 +45,4 @@ as title reference
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

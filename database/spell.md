@@ -243,23 +243,23 @@ The targets value stored for this record.
 
 ### spellFocusObject
 
-The spell focus object value stored for this record. References [spellfocusobject.id](spellfocusobject.md#id).
+The spell focus object value stored for this record. References [spellfocusobject.id](spellfocusobject#id).
 
 ### casterAuraSpell
 
-The caster aura spell value stored for this record. References [spell.id](spell.md#id).
+The caster aura spell value stored for this record. References [spell.id](spell#id).
 
 ### targetAuraSpell
 
-The target aura spell value stored for this record. References [spell.id](spell.md#id).
+The target aura spell value stored for this record. References [spell.id](spell#id).
 
 ### casterAuraSpellNot
 
-The caster aura spell not value stored for this record. References [spell.id](spell.md#id).
+The caster aura spell not value stored for this record. References [spell.id](spell#id).
 
 ### targetAuraSpellNot
 
-The target aura spell not value stored for this record. References [spell.id](spell.md#id).
+The target aura spell not value stored for this record. References [spell.id](spell#id).
 
 ### castTimeId
 
@@ -439,7 +439,7 @@ These fields store the indexed effect chain target values for indices 1 through 
 
 ### effect[1-3]CreateItemId
 
-Identifier for the associated effect create item record. This meaning applies to indices 1 through 3. References [items.id](items.md#id).
+Identifier for the associated effect create item record. This meaning applies to indices 1 through 3. References [items.id](items#id).
 
 ### effect[1-3]MiscValue
 
@@ -471,7 +471,7 @@ These fields store the indexed effect bonus multiplier values for indices 1 thro
 
 ### iconId
 
-The icon identifier for this record. References [icons.id](icons.md#id).
+The icon identifier for this record. References [icons.id](icons#id).
 
 ### iconIdBak
 
@@ -527,7 +527,7 @@ The damage class value stored for this record.
 
 ### minFactionId
 
-Identifier for the associated min faction record. References [factions.id](factions.md#id).
+Identifier for the associated min faction record. References [factions.id](factions#id).
 
 ### minReputation
 
@@ -551,7 +551,7 @@ Bit flags controlling req class; interpretation depends on the consuming game-da
 
 ### reqSpellId
 
-Identifier for the associated req spell record. References [spell.id](spell.md#id).
+Identifier for the associated req spell record. References [spell.id](spell#id).
 
 ### reqSkillLevel
 
@@ -626,4 +626,4 @@ The training cost value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

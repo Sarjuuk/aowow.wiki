@@ -38,4 +38,4 @@ The source DBC's slot value for this summonproperties record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

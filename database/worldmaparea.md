@@ -36,7 +36,7 @@ The map identifier for this worldmaparea record.
 
 ### areaId
 
-The area identifier for this worldmaparea record. References [zones.id](zones.md#id).
+The area identifier for this worldmaparea record. References [zones.id](zones#id).
 
 ### nameINT
 
@@ -68,4 +68,4 @@ The source DBC's default dungeon map id value for this worldmaparea record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

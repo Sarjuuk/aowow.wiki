@@ -28,7 +28,7 @@ The row identifier for this record.
 
 ### holidayId
 
-The holiday identifier for this record. References [holidays.id](holidays.md#id).
+The holiday identifier for this record. References [holidays.id](holidays#id).
 
 ### cuFlags
 
@@ -65,4 +65,4 @@ The description text for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

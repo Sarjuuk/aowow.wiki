@@ -25,7 +25,7 @@ The row identifier for this record.
 
 ### editorId
 
-Identifier for the associated editor record. References [account.id](account.md#id).
+Identifier for the associated editor record. References [account.id](account#id).
 
 ### editDate
 
@@ -51,8 +51,8 @@ The title text for this record.
 
 ## Foreign keys
 
-- `editorId` references [`account`](account.md#id) (`id`); ON DELETE SET NULL ON UPDATE CASCADE.
+- `editorId` references [`account`](account#id) (`id`); ON DELETE SET NULL ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

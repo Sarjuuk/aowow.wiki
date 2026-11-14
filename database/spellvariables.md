@@ -33,4 +33,4 @@ The source DBC's vars value for this spellvariables record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

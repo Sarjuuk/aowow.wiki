@@ -42,4 +42,4 @@ These fields store the indexed field values for indices 1 through 10.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

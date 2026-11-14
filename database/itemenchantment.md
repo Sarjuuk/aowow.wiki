@@ -93,7 +93,7 @@ Identifier for the associated condition record.
 
 ### skillLine
 
-The skill line value stored for this record. References [skillline.id](skillline.md#id).
+The skill line value stored for this record. References [skillline.id](skillline#id).
 
 ### skillLevel
 
@@ -109,4 +109,4 @@ The required level value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

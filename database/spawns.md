@@ -52,7 +52,7 @@ Bit flags controlling phase; interpretation depends on the consuming game-data f
 
 ### areaId
 
-The area identifier for this record. References [zones.id](zones.md#id).
+The area identifier for this record. References [zones.id](zones#id).
 
 ### floor
 
@@ -87,4 +87,4 @@ Identifier for the associated string record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

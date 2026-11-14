@@ -18,11 +18,11 @@
 
 ### raceId
 
-The race identifier for this record. References [races.id](races.md#id).
+The race identifier for this record. References [races.id](races#id).
 
 ### soundId
 
-The sound identifier for this record. References [sounds.id](sounds.md#id).
+The sound identifier for this record. References [sounds.id](sounds#id).
 
 ### gender
 
@@ -36,4 +36,4 @@ The gender value for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

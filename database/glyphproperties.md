@@ -24,7 +24,7 @@ The row identifier for this record.
 
 ### spellId
 
-The spell identifier for this record. References [spell.id](spell.md#id).
+The spell identifier for this record. References [spell.id](spell#id).
 
 ### typeFlags
 
@@ -32,7 +32,7 @@ Bit flags controlling type; interpretation depends on the consuming game-data fi
 
 ### iconId
 
-The icon identifier for this record. References [icons.id](icons.md#id).
+The icon identifier for this record. References [icons.id](icons#id).
 
 ### iconIdBak
 
@@ -44,4 +44,4 @@ The icon id bak value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

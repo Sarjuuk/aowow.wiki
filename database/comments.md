@@ -44,7 +44,7 @@ ID Of Page
 
 ### userId
 
-User ID References [account.id](account.md#id).
+User ID References [account.id](account#id).
 
 ### roles
 
@@ -68,7 +68,7 @@ Reply To, comment ID
 
 ### editUserId
 
-Last Edit User ID References [account.id](account.md#id).
+Last Edit User ID References [account.id](account#id).
 
 ### editDate
 
@@ -80,7 +80,7 @@ Count Of Edits
 
 ### deleteUserId
 
-Identifier for the associated delete user record. References [account.id](account.md#id).
+Identifier for the associated delete user record. References [account.id](account#id).
 
 ### deleteDate
 
@@ -88,7 +88,7 @@ The delete date value stored for this record.
 
 ### responseUserId
 
-Identifier for the associated response user record. References [account.id](account.md#id).
+Identifier for the associated response user record. References [account.id](account#id).
 
 ### responseBody
 
@@ -106,8 +106,8 @@ The response roles value stored for this record.
 
 ## Foreign keys
 
-- `userId` references [`account`](account.md#id) (`id`); ON DELETE SET NULL ON UPDATE CASCADE.
+- `userId` references [`account`](account#id) (`id`); ON DELETE SET NULL ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

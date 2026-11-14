@@ -57,4 +57,4 @@ The source DBC's category mask value for this totemcategory record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

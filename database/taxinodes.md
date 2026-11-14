@@ -48,7 +48,7 @@ The map y value stored for this record.
 
 ### areaId
 
-The area identifier for this record. References [zones.id](zones.md#id).
+The area identifier for this record. References [zones.id](zones#id).
 
 ### areaX
 
@@ -93,4 +93,4 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

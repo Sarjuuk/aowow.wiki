@@ -19,11 +19,11 @@
 
 ### emoteId
 
-Identifier for the associated emote record. References [emotes.id](emotes.md#id).
+Identifier for the associated emote record. References [emotes.id](emotes#id).
 
 ### raceId
 
-The race identifier for this record. References [races.id](races.md#id).
+The race identifier for this record. References [races.id](races#id).
 
 ### gender
 
@@ -31,7 +31,7 @@ The gender value for this record.
 
 ### soundId
 
-The sound identifier for this record. References [sounds.id](sounds.md#id).
+The sound identifier for this record. References [sounds.id](sounds#id).
 
 ## Indexes
 
@@ -42,4 +42,4 @@ The sound identifier for this record. References [sounds.id](sounds.md#id).
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

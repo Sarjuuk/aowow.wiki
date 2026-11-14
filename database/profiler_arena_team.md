@@ -115,4 +115,4 @@ The border color value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

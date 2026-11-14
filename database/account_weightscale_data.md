@@ -34,8 +34,8 @@ The val value stored for this record.
 
 ## Foreign keys
 
-- `id` references [`account_weightscales`](account_weightscales.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `id` references [`account_weightscales`](account_weightscales#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

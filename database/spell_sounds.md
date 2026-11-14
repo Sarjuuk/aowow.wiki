@@ -114,4 +114,4 @@ not predicted by js
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

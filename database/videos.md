@@ -42,7 +42,7 @@ The identifier of the entity selected by type for this record.
 
 ### userIdOwner
 
-The user id owner value stored for this record. References [account.id](account.md#id).
+The user id owner value stored for this record. References [account.id](account#id).
 
 ### date
 
@@ -82,11 +82,11 @@ The status for this record.
 
 ### userIdApprove
 
-The user id approve value stored for this record. References [account.id](account.md#id).
+The user id approve value stored for this record. References [account.id](account#id).
 
 ### userIdeDelete
 
-The user ide delete value stored for this record. References [account.id](account.md#id).
+The user ide delete value stored for this record. References [account.id](account#id).
 
 ## Indexes
 
@@ -96,8 +96,8 @@ The user ide delete value stored for this record. References [account.id](accoun
 
 ## Foreign keys
 
-- `userIdOwner` references [`account`](account.md#id) (`id`); ON DELETE SET NULL ON UPDATE CASCADE.
+- `userIdOwner` references [`account`](account#id) (`id`); ON DELETE SET NULL ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

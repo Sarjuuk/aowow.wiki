@@ -45,7 +45,7 @@ The display id h value stored for this record.
 
 ### spellId[1-8]
 
-These fields store the indexed spell id values for indices 1 through 8. References [spell.id](spell.md#id).
+These fields store the indexed spell id values for indices 1 through 8. References [spell.id](spell#id).
 
 ### comment
 
@@ -57,4 +57,4 @@ The comment text for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

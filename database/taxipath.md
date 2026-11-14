@@ -34,4 +34,4 @@ Identifier for the associated end node record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

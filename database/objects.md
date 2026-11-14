@@ -158,4 +158,4 @@ Identifier for the associated string record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

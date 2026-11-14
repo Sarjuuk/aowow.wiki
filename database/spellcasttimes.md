@@ -43,4 +43,4 @@ The source DBC's min cast time value for this spellcasttimes record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

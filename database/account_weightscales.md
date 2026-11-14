@@ -25,7 +25,7 @@ The row identifier for this record.
 
 ### userId
 
-The owning account identifier for this record. References [account.id](account.md#id).
+The owning account identifier for this record. References [account.id](account#id).
 
 ### name
 
@@ -33,7 +33,7 @@ The name for this record.
 
 ### class
 
-The class identifier for this record. References [classes.id](classes.md#id).
+The class identifier for this record. References [classes.id](classes#id).
 
 ### orderIdx
 
@@ -50,8 +50,8 @@ The icon name or identifier for this record.
 
 ## Foreign keys
 
-- `userId` references [`account`](account.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `userId` references [`account`](account#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

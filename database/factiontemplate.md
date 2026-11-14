@@ -24,7 +24,7 @@ The row identifier for this record.
 
 ### factionId
 
-Identifier for the associated faction record. References [factions.id](factions.md#id).
+Identifier for the associated faction record. References [factions.id](factions#id).
 
 ### flags
 
@@ -44,4 +44,4 @@ Horde: -1 - hostile, 1 - friendly, 0 - neutral
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

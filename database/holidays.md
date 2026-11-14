@@ -72,7 +72,7 @@ The texture string value stored for this record.
 
 ### iconId
 
-The icon identifier for this record. References [icons.id](icons.md#id).
+The icon identifier for this record. References [icons.id](icons#id).
 
 ## Indexes
 
@@ -80,4 +80,4 @@ The icon identifier for this record. References [icons.id](icons.md#id).
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

@@ -28,7 +28,7 @@ The type guid value stored for this record.
 
 ### areaId
 
-The area identifier for this record. References [zones.id](zones.md#id).
+The area identifier for this record. References [zones.id](zones#id).
 
 ### floor
 
@@ -44,4 +44,4 @@ Aowow revision, when this override was applied
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

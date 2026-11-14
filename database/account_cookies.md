@@ -14,7 +14,7 @@
 
 ### userId
 
-The owning account identifier for this record. References [account.id](account.md#id).
+The owning account identifier for this record. References [account.id](account#id).
 
 ### name
 
@@ -31,8 +31,8 @@ The stored data payload for this record.
 
 ## Foreign keys
 
-- `userId` references [`account`](account.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `userId` references [`account`](account#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

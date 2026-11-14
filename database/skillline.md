@@ -66,7 +66,7 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ### iconId
 
-The icon identifier for this record. References [icons.id](icons.md#id).
+The icon identifier for this record. References [icons.id](icons#id).
 
 ### iconIdBak
 
@@ -90,4 +90,4 @@ space-separated spellIds
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

@@ -19,11 +19,11 @@
 
 ### arenaTeamId
 
-Identifier for the associated arena team record. References [profiler_arena_team.id](profiler_arena_team.md#id).
+Identifier for the associated arena team record. References [profiler_arena_team.id](profiler_arena_team#id).
 
 ### profileId
 
-The character profile identifier for this record. References [profiler_profiles.id](profiler_profiles.md#id).
+The character profile identifier for this record. References [profiler_profiles.id](profiler_profiles#id).
 
 ### captain
 
@@ -56,9 +56,9 @@ The personal rating value stored for this record.
 
 ## Foreign keys
 
-- `arenaTeamId` references [`profiler_arena_team`](profiler_arena_team.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
-- `profileId` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `arenaTeamId` references [`profiler_arena_team`](profiler_arena_team#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `profileId` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

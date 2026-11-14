@@ -17,7 +17,7 @@ The row identifier for this record.
 
 ### titleId
 
-Identifier for the associated title record. References [titles.id](titles.md#id).
+Identifier for the associated title record. References [titles.id](titles#id).
 
 ## Indexes
 
@@ -26,8 +26,8 @@ Identifier for the associated title record. References [titles.id](titles.md#id)
 
 ## Foreign keys
 
-- `id` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `id` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

@@ -88,15 +88,15 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ### iconId
 
-The icon identifier for this record. References [icons.id](icons.md#id).
+The icon identifier for this record. References [icons.id](icons#id).
 
 ### skillLineId
 
-Identifier for the associated skill line record. References [skillline.id](skillline.md#id).
+Identifier for the associated skill line record. References [skillline.id](skillline#id).
 
 ### `spellId[1-4]`
 
-These fields store the indexed spell id values for indices 1 through 4. References [spell.id](spell.md#id).
+These fields store the indexed spell id values for indices 1 through 4. References [spell.id](spell#id).
 
 ### armor
 
@@ -117,4 +117,4 @@ The health value for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

@@ -58,8 +58,8 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ## Foreign keys
 
-- `featureId` references [`home_featuredbox`](home_featuredbox.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `featureId` references [`home_featuredbox`](home_featuredbox#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

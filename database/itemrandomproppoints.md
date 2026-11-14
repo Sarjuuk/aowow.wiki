@@ -55,4 +55,4 @@ These fields store the indexed uncommon values for indices 1 through 5.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

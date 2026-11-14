@@ -14,7 +14,7 @@
 
 ### guildId
 
-The guild identifier for this record. References [profiler_guild.id](profiler_guild.md#id).
+The guild identifier for this record. References [profiler_guild.id](profiler_guild#id).
 
 ### rank
 
@@ -31,8 +31,8 @@ The name for this record.
 
 ## Foreign keys
 
-- `guildId` references [`profiler_guild`](profiler_guild.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `guildId` references [`profiler_guild`](profiler_guild#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

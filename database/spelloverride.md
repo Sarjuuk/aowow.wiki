@@ -29,7 +29,7 @@ The record identifier for this spelloverride record.
 
 ### spellId[1-5]
 
-These fields store the indexed spell id values for indices 1 through 5. References [spell.id](spell.md#id).
+These fields store the indexed spell id values for indices 1 through 5. References [spell.id](spell#id).
 
 ## Indexes
 
@@ -37,4 +37,4 @@ These fields store the indexed spell id values for indices 1 through 5. Referenc
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

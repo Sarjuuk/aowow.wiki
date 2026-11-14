@@ -50,11 +50,11 @@ see defines.php for flags
 
 ### factionId
 
-Identifier for the associated faction record. References [factions.id](factions.md#id).
+Identifier for the associated faction record. References [factions.id](factions#id).
 
 ### startAreaId
 
-Identifier for the associated start area record. References [zones.id](zones.md#id).
+Identifier for the associated start area record. References [zones.id](zones#id).
 
 ### leader
 
@@ -99,4 +99,4 @@ The expansion value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

@@ -72,7 +72,7 @@ The expansion value stored for this record.
 
 ### qmNpcIds
 
-space separated References [creature.id](creature.md#id).
+space separated References [creature.id](creature#id).
 
 ### templateIds
 
@@ -84,7 +84,7 @@ see defines.php for flags
 
 ### parentFactionId
 
-Identifier for the associated parent faction record. References [factions.id](factions.md#id).
+Identifier for the associated parent faction record. References [factions.id](factions#id).
 
 ### spilloverRateIn
 
@@ -117,4 +117,4 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

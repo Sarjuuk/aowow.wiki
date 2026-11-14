@@ -56,7 +56,7 @@ The name for this record.
 
 ### quest
 
-The quest identifier for this record. References [quests.id](quests.md#id).
+The quest identifier for this record. References [quests.id](quests#id).
 
 ## Indexes
 
@@ -66,4 +66,4 @@ The quest identifier for this record. References [quests.id](quests.md#id).
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

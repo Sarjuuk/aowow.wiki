@@ -57,4 +57,4 @@ The source DBC's is gem value for this itemlimitcategory record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

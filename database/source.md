@@ -61,7 +61,7 @@ Identifier for the associated more type record.
 
 ### moreZoneId
 
-Identifier for the associated more zone record. References [zones.id](zones.md#id).
+Identifier for the associated more zone record. References [zones.id](zones#id).
 
 ### moreMask
 
@@ -101,4 +101,4 @@ Index-specific meanings:
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

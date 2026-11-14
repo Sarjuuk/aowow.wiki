@@ -34,7 +34,7 @@ The row identifier for this record.
 
 ### userId
 
-The owning account identifier for this record. References [account.id](account.md#id).
+The owning account identifier for this record. References [account.id](account#id).
 
 ### assigned
 
@@ -95,4 +95,4 @@ The email address for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

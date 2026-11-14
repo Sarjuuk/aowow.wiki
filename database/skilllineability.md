@@ -32,11 +32,11 @@ The record identifier for this skilllineability record.
 
 ### skillLineId
 
-The skill-line identifier for this skilllineability record. References [skillline.id](skillline.md#id).
+The skill-line identifier for this skilllineability record. References [skillline.id](skillline#id).
 
 ### spellId
 
-The spell identifier for this skilllineability record. References [spell.id](spell.md#id).
+The spell identifier for this skilllineability record. References [spell.id](spell#id).
 
 ### reqRaceMask
 
@@ -68,4 +68,4 @@ The source DBC's skill level yellow value for this skilllineability record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

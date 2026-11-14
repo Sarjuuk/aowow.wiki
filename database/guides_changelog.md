@@ -33,7 +33,7 @@ The date or timestamp for this record.
 
 ### userId
 
-The owning account identifier for this record. References [account.id](account.md#id).
+The owning account identifier for this record. References [account.id](account#id).
 
 ### status
 
@@ -49,4 +49,4 @@ The msg value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

@@ -157,4 +157,4 @@ timestamp when rename is available again
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

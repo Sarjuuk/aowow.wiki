@@ -70,11 +70,11 @@ The bit flags for this record.
 
 ### parentEmote
 
-The parent emote value stored for this record. References [emotes.id](emotes.md#id).
+The parent emote value stored for this record. References [emotes.id](emotes#id).
 
 ### soundId
 
-The sound identifier for this record. References [sounds.id](sounds.md#id).
+The sound identifier for this record. References [sounds.id](sounds#id).
 
 ### state
 
@@ -111,4 +111,4 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

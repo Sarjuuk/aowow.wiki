@@ -17,7 +17,7 @@ The row identifier for this record.
 
 ### spellId
 
-The spell identifier for this record. References [spell.id](spell.md#id).
+The spell identifier for this record. References [spell.id](spell#id).
 
 ## Indexes
 
@@ -26,8 +26,8 @@ The spell identifier for this record. References [spell.id](spell.md#id).
 
 ## Foreign keys
 
-- `id` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `id` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

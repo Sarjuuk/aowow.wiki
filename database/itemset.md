@@ -97,7 +97,7 @@ Fields  store localized values for their corresponding base fields. The numeric 
 
 ### item[1-10]
 
-These fields store the indexed item values for indices 1 through 10. References [items.id](items.md#id).
+These fields store the indexed item values for indices 1 through 10. References [items.id](items#id).
 
 ### spell[1-8]
 
@@ -173,4 +173,4 @@ The skill level value stored for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

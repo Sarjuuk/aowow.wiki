@@ -33,4 +33,4 @@ The source DBC's data value for this teamcontributionpoints record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

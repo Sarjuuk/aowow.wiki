@@ -14,11 +14,11 @@
 
 ### accountId
 
-The account identifier for this record. References [account.id](account.md#id).
+The account identifier for this record. References [account.id](account#id).
 
 ### profileId
 
-The character profile identifier for this record. References [profiler_profiles.id](profiler_profiles.md#id).
+The character profile identifier for this record. References [profiler_profiles.id](profiler_profiles#id).
 
 ### extraFlags
 
@@ -32,9 +32,9 @@ Bit flags controlling extra; interpretation depends on the consuming game-data f
 
 ## Foreign keys
 
-- `accountId` references [`account`](account.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
-- `profileId` references [`profiler_profiles`](profiler_profiles.md#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `accountId` references [`account`](account#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
+- `profileId` references [`profiler_profiles`](profiler_profiles#id) (`id`); ON DELETE CASCADE ON UPDATE CASCADE.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

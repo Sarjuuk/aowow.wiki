@@ -132,4 +132,4 @@ The source DBC's plate chest armor value for this scalingstatvalues record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

@@ -231,15 +231,15 @@ Identifier for the associated event record.
 
 ### prevQuestId
 
-Identifier for the associated prev quest record. References [quests.id](quests.md#id).
+Identifier for the associated prev quest record. References [quests.id](quests#id).
 
 ### nextQuestId
 
-Identifier for the associated next quest record. References [quests.id](quests.md#id).
+Identifier for the associated next quest record. References [quests.id](quests#id).
 
 ### breadcrumbForQuestId
 
-Identifier for the associated breadcrumb for quest record. References [quests.id](quests.md#id).
+Identifier for the associated breadcrumb for quest record. References [quests.id](quests#id).
 
 ### exclusiveGroup
 
@@ -247,7 +247,7 @@ The exclusive group value stored for this record.
 
 ### nextQuestIdChain
 
-The next quest id chain value stored for this record. References [quests.id](quests.md#id).
+The next quest id chain value stored for this record. References [quests.id](quests#id).
 
 ### flags
 
@@ -279,7 +279,7 @@ The req skill points value stored for this record.
 
 ### reqFactionId[1-2]
 
-These fields store the indexed req faction id values for indices 1 through 2. References [factions.id](factions.md#id).
+These fields store the indexed req faction id values for indices 1 through 2. References [factions.id](factions#id).
 
 ### reqFactionValue[1-2]
 
@@ -307,7 +307,7 @@ The req player kills value stored for this record.
 
 ### sourceItemId
 
-Identifier for the associated source item record. References [items.id](items.md#id).
+Identifier for the associated source item record. References [items.id](items#id).
 
 ### sourceItemCount
 
@@ -315,7 +315,7 @@ The source item count value stored for this record.
 
 ### sourceSpellId
 
-Identifier for the associated source spell record. References [spell.id](spell.md#id).
+Identifier for the associated source spell record. References [spell.id](spell#id).
 
 ### rewardXPId
 
@@ -355,7 +355,7 @@ The reward mail delay value stored for this record.
 
 ### rewardTitleId
 
-Identifier for the associated reward title record. References [titles.id](titles.md#id).
+Identifier for the associated reward title record. References [titles.id](titles#id).
 
 ### rewardTalents
 
@@ -367,7 +367,7 @@ The reward arena points value stored for this record.
 
 ### rewardItemId[1-4]
 
-These fields store the indexed reward item id values for indices 1 through 4. References [items.id](items.md#id).
+These fields store the indexed reward item id values for indices 1 through 4. References [items.id](items#id).
 
 ### rewardItemCount[1-4]
 
@@ -375,7 +375,7 @@ These fields store the indexed reward item count values for indices 1 through 4.
 
 ### rewardChoiceItemId[1-6]
 
-These fields store the indexed reward choice item id values for indices 1 through 6. References [items.id](items.md#id).
+These fields store the indexed reward choice item id values for indices 1 through 6. References [items.id](items#id).
 
 ### rewardChoiceItemCount[1-6]
 
@@ -383,7 +383,7 @@ These fields store the indexed reward choice item count values for indices 1 thr
 
 ### rewardFactionId[1-5]
 
-faction id from Faction.dbc in this case. This meaning applies to indices 1 through 5. References [factions.id](factions.md#id).
+faction id from Faction.dbc in this case. This meaning applies to indices 1 through 5. References [factions.id](factions#id).
 
 ### rewardFactionValue[1-5]
 
@@ -418,7 +418,7 @@ These fields store the indexed req npc or go count values for indices 1 through 
 
 ### reqSourceItemId[1-4]
 
-These fields store the indexed req source item id values for indices 1 through 4. References [items.id](items.md#id).
+These fields store the indexed req source item id values for indices 1 through 4. References [items.id](items#id).
 
 ### reqSourceItemCount[1-4]
 
@@ -426,7 +426,7 @@ These fields store the indexed req source item count values for indices 1 throug
 
 ### reqItemId[1-6]
 
-These fields store the indexed req item id values for indices 1 through 6. References [items.id](items.md#id).
+These fields store the indexed req item id values for indices 1 through 6. References [items.id](items#id).
 
 ### reqItemCount[1-6]
 
@@ -495,4 +495,4 @@ Fields store localized values for their corresponding base fields. The numeric s
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)

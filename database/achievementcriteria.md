@@ -38,7 +38,7 @@ The row identifier for this record.
 
 ### refAchievementId
 
-Identifier for the associated ref achievement record. References [achievement.id](achievement.md#id).
+Identifier for the associated ref achievement record. References [achievement.id](achievement#id).
 
 ### type
 
@@ -85,4 +85,4 @@ The ordering value for this record.
 
 ---
 
-[Database table index](../database.md)
+[Database table index](../database)
