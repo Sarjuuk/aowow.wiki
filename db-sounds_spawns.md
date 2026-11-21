@@ -1,0 +1,74 @@
+# sounds_spawns
+
+**Table purpose:** Sound emitter spawn locations.
+
+## Rebuild
+
+- **Setup script:** [spawns.ss.php](https://github.com/Sarjuuk/aowow/blob/master/setup/tools/sqlgen/spawns.ss.php). **Command:** `php aowow --sql=spawns --soundemitter`.
+
+## Structure
+
+| Field | Data type | Nullable | Default |
+|---|---|---:|---|
+| [`guid`](#guid) | `int(10) unsigned` | No | `—` |
+| [`typeId`](#typeid) | `int(10) unsigned` | No | `—` |
+| [`flags`](#flags) | `int(10) unsigned` | No | `—` |
+| [`areaId`](#areaid) | `smallint(5) unsigned` | No | `—` |
+| [`areaX`](#areax) | `float unsigned` | No | `—` |
+| [`areaY`](#areay) | `float unsigned` | No | `—` |
+| [`floor`](#floor) | `tinyint(3) unsigned` | No | `—` |
+| [`mapId`](#mapid) | `smallint(5) unsigned` | No | `—` |
+| [`mapX`](#mapx) | `float` | No | `—` |
+| [`mapY`](#mapy) | `float` | No | `—` |
+
+## Description
+
+### typeId
+
+The sound id referenced by the SoundEmitter DBC record.
+
+### guid
+
+The SoundEmitter DBC record identifier.
+
+### flags
+
+Bit flags identifying special spawn sources.
+
+### areaId
+
+The area identifier for this record. References [zones.id](db-zones#id).
+
+### floor
+
+The floor value stored for this record.
+
+### areaX
+
+The X coordinate within the area.
+
+### areaY
+
+The Y coordinate within the area.
+
+### mapId
+
+The map identifier for the spawn's world position.
+
+### mapX
+
+The X coordinate in map space.
+
+### mapY
+
+The Y coordinate in map space.
+
+## Indexes
+
+- **PRIMARY KEY:** `guid`
+- **idx_type (KEY):** `typeId`
+- **idx_area (KEY):** `areaId`
+
+---
+
+[Database table index](database)
