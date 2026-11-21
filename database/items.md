@@ -28,7 +28,7 @@
 | [`iconId`](#iconid) | `smallint(5) unsigned` | No | `0` |
 | [`displayId`](#displayid) | `mediumint(8) unsigned` | No | `0` |
 | [`spellVisualId`](#spellvisualid) | `smallint(5) unsigned` | No | `0` |
-| [`itemVisualId`](#itemvisualid) | `smallint unsigned` | No | `0` |
+| [`itemVisualId`](#itemvisualid) | `smallint(5) unsigned` | No | `0` |
 | [`quality`](#quality) | `tinyint(3) unsigned` | No | `0` |
 | [`flags`](#flags) | `int(10) unsigned` | No | `0` |
 | [`flagsExtra`](#flagsextra) | `int(10) unsigned` | No | `0` |

@@ -23,6 +23,7 @@ Aowow tables in the canonical schema (`setup/sql/01-db_structure.sql`) and persi
 - [achievementcriteria](database/achievementcriteria)
 - [announcements](database/announcements)
 - [areatrigger](database/areatrigger)
+- [areatrigger_spawns](database/areatrigger_spawns)
 - [articles](database/articles)
 
 ### C
@@ -34,6 +35,7 @@ Aowow tables in the canonical schema (`setup/sql/01-db_structure.sql`) and persi
 - [creature_search](database/creature_search)
 - [creature_sounds](database/creature_sounds)
 - [creature_waypoints](database/creature_waypoints)
+- [creature_spawns](database/creature_spawns)
 - [currencies](database/currencies)
 
 ### D
@@ -100,6 +102,8 @@ Aowow tables in the canonical schema (`setup/sql/01-db_structure.sql`) and persi
 - [objectdifficulty](database/objectdifficulty)
 - [objects](database/objects)
 - [objects_search](database/objects_search)
+- [objects_spawns](database/objects_spawns)
+- [objects_spawns](database/objects_waypoints)
 
 ### P
 
@@ -146,11 +150,10 @@ Aowow tables in the canonical schema (`setup/sql/01-db_structure.sql`) and persi
 - [shapeshiftforms](database/shapeshiftforms)
 - [skillline](database/skillline)
 - [skilllineability](database/skilllineability)
-- [soundemitters](database/soundemitters)
 - [sounds](database/sounds)
 - [sounds_files](database/sounds_files)
+- [sounds_spawns](database/sounds_spawns)
 - [source](database/source)
-- [spawns](database/spawns)
 - [spawns_override](database/spawns_override)
 - [spell](database/spell)
 - [spell_search](database/spell_search)
@@ -188,4 +191,5 @@ Aowow tables in the canonical schema (`setup/sql/01-db_structure.sql`) and persi
 ### Z
 
 - [zones](database/zones)
+- [zones_spawns](database/zones_spawns)
 - [zones_sounds](database/zones_sounds)

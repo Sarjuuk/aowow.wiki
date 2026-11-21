@@ -30,9 +30,6 @@
 | [`levelMax`](#levelmax) | `tinyint(3) unsigned` | No | `—` |
 | [`attunementsN`](#attunementsn) | `text` | No | `—` |
 | [`attunementsH`](#attunementsh) | `text` | No | `—` |
-| [`parentMapId`](#parentmapid) | `smallint(5) unsigned` | No | `—` |
-| [`parentX`](#parentx) | `float` | No | `—` |
-| [`parentY`](#parenty) | `float` | No | `—` |
 | [`name_loc0`](#name_locn) | `varchar(120)` | Yes | `NULL` |
 | [`name_loc2`](#name_locn) | `varchar(120)` | Yes | `NULL` |
 | [`name_loc3`](#name_locn) | `varchar(120)` | Yes | `NULL` |
@@ -121,18 +118,6 @@ space separated; type:typeId
 ### attunementsH
 
 space separated; type:typeId
-
-### parentMapId
-
-Identifier for the associated parent map record.
-
-### parentX
-
-The parent x value stored for this record.
-
-### parentY
-
-The parent y value stored for this record.
 
 ### name_locN
 

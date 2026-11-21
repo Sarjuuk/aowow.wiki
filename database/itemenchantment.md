@@ -30,7 +30,7 @@
 | [`name_loc4`](#name_locn) | `varchar(84)` | Yes | `NULL` |
 | [`name_loc6`](#name_locn) | `varchar(89)` | Yes | `NULL` |
 | [`name_loc8`](#name_locn) | `varchar(96)` | Yes | `NULL` |
-| [`itemVisualId`](#itemvisualid) | `smallint unsigned` | No | `—` |
+| [`itemVisualId`](#itemvisualid) | `smallint(5) unsigned` | No | `—` |
 | [`conditionId`](#conditionid) | `tinyint(3) unsigned` | No | `—` |
 | [`skillLine`](#skillline) | `smallint(5) unsigned` | No | `—` |
 | [`skillLevel`](#skilllevel) | `smallint(5) unsigned` | No | `—` |

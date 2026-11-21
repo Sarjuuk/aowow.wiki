@@ -10,19 +10,24 @@
 
 | Field | Data type | Nullable | Default |
 |---|---|---:|---|
-| [`creatureOrPath`](#creatureorpath) | `int(11)` | No | `—` |
+| [`pathId`](#pathid) | `int(10) unsigned` | No | `—` |
 | [`point`](#point) | `smallint(5) unsigned` | No | `—` |
 | [`areaId`](#areaid) | `smallint(5) unsigned` | No | `—` |
+| [`areaX`](#areax) | `float unsigned` | No | `—` |
+| [`areaY`](#areay) | `float unsigned` | No | `—` |
 | [`floor`](#floor) | `tinyint(4)` | No | `-1` |
-| [`posX`](#posx) | `float unsigned` | No | `—` |
-| [`posY`](#posy) | `float unsigned` | No | `—` |
+| [`mapId`](#mapid) | `smallint(5) unsigned` | No | `—` |
+| [`mapX`](#mapx) | `float` | No | `—` |
+| [`mapY`](#mapy) | `float` | No | `—` |
 | [`wait`](#wait) | `int(10) unsigned` | No | `0` |
+| [`action`](#action) | `int(10) unsigned` | No | `—` |
+| [`actionChance`](#actionchance) | `smallint(5) unsigned` | No | `—` |
 
 ## Description
 
-### creatureOrPath
+### pathId
 
-The creature or path value stored for this record.
+Identifier of the associated creature waypoint path.
 
 ### point
 
@@ -36,21 +41,42 @@ The area identifier for this record. References [zones.id](zones#id).
 
 The floor value stored for this record.
 
-### posX
+### areaX
 
-The pos x value stored for this record.
+The X coordinate within the area.
 
-### posY
+### areaY
 
-The pos y value stored for this record.
+The Y coordinate within the area.
+
+### mapId
+
+The map identifier for the waypoint's world position.
+
+### mapX
+
+The X coordinate in map space.
+
+### mapY
+
+The Y coordinate in map space.
 
 ### wait
 
-The wait value stored for this record.
+Wait time at the waypoint.
+
+### action
+
+Action identifier associated with the waypoint.
+
+### actionChance
+
+Chance, in percent, for the waypoint action to run.
 
 ## Indexes
 
-- **PRIMARY KEY:** `creatureOrPath,point,areaId,floor`
+- **PRIMARY KEY:** `pathId,point`
+- **idx_map (KEY):** `mapId`
 
 ---
 
