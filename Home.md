@@ -1,3 +1,4 @@
-# Aowow wiki
+# AoWoW wiki
 
-Start here: [Database tables](database).
+* [Database tables](database)
+* [Migrations](migrations)
