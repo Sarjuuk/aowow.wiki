@@ -45,21 +45,31 @@
 
 The row identifier for this record.
 
+<br>
+
 ### type
 
 The entity type or category for this record.
+
+<br>
 
 ### typeCat
 
 The type cat value stored for this record.
 
+<br>
+
 ### event
 
 The event value stored for this record.
 
+<br>
+
 ### displayId
 
 Identifier for the associated display record.
+
+<br>
 
 ### name_locN
 
@@ -74,69 +84,103 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### faction
 
 The faction identifier for this record.
+
+<br>
 
 ### flags
 
 The bit flags for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
+
+<br>
 
 ### lootId
 
 Identifier for the associated loot record.
 
+<br>
+
 ### lockId
 
 Identifier for the associated lock record.
+
+<br>
 
 ### reqSkill
 
 The req skill value stored for this record.
 
+<br>
+
 ### pageTextId
 
 Identifier for the associated page text record.
+
+<br>
 
 ### linkedTrap
 
 The linked trap value stored for this record.
 
+<br>
+
 ### reqQuest
 
 The req quest value stored for this record.
+
+<br>
 
 ### spellFocusId
 
 Identifier for the associated spell focus record.
 
+<br>
+
 ### onUseSpell
 
 The on use spell value stored for this record.
+
+<br>
 
 ### onSuccessSpell
 
 The on success spell value stored for this record.
 
+<br>
+
 ### auraSpell
 
 The aura spell value stored for this record.
+
+<br>
 
 ### triggeredSpell
 
 The triggered spell value stored for this record.
 
+<br>
+
 ### miscInfo
 
 The misc info value stored for this record.
 
+<br>
+
 ### ScriptOrAI
 
 The script or ai value stored for this record.
+
+<br>
 
 ### StringId
 

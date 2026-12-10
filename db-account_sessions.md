@@ -21,29 +21,43 @@
 
 The owning account identifier for this record. References [account.id](db-account#id).
 
+<br>
+
 ### sessionId
 
 PHPSESSID
+
+<br>
 
 ### created
 
 Unix timestamp when the session was created.
 
+<br>
+
 ### expires
 
 Unix timestamp when the session expires; `0` means it does not expire.
+
+<br>
 
 ### touched
 
 Unix timestamp of the session's most recent activity.
 
+<br>
+
 ### deviceInfo
 
 HTTP User-Agent string sent by the client.
 
+<br>
+
 ### ip
 
 Most recently observed client IP address.
+
+<br>
 
 ### status
 

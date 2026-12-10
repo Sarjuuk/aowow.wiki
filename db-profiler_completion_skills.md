@@ -17,13 +17,19 @@
 
 The row identifier for this record.
 
+<br>
+
 ### skillId
 
 Identifier for the associated skill record.
 
+<br>
+
 ### value
 
 The stored value for this record.
+
+<br>
 
 ### max
 

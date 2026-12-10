@@ -15,6 +15,8 @@
 
 The row identifier for this record.
 
+<br>
+
 ### titleId
 
 Identifier for the associated title record. References [titles.id](db-titles#id).

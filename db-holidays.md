@@ -36,15 +36,23 @@
 
 The row identifier for this record.
 
+<br>
+
 ### bossCreature
 
 The boss creature value stored for this record.
+
+<br>
 
 ### achievementCatOrId
 
 Identifier for the associated achievement cat or record.
 
+<br>
+
 ### name_locN
+<br>
+
 ### description_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -58,17 +66,25 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### looping
 
 The looping value stored for this record.
+
+<br>
 
 ### scheduleType
 
 The schedule type value stored for this record.
 
+<br>
+
 ### textureString
 
 The texture string value stored for this record.
+
+<br>
 
 ### iconId
 

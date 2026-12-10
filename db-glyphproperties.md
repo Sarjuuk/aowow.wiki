@@ -22,17 +22,25 @@
 
 The row identifier for this record.
 
+<br>
+
 ### spellId
 
 The spell identifier for this record. References [spell.id](db-spell#id).
+
+<br>
 
 ### typeFlags
 
 Bit flags controlling type; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### iconId
 
 The icon identifier for this record. References [icons.id](db-icons#id).
+
+<br>
 
 ### iconIdBak
 

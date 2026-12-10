@@ -36,17 +36,25 @@
 
 The row identifier for this record.
 
+<br>
+
 ### refAchievementId
 
 Identifier for the associated ref achievement record. References [achievement.id](db-achievement#id).
+
+<br>
 
 ### type
 
 The entity type or category for this record.
 
+<br>
+
 ### `value[1-6]`
 
 These fields store the indexed value values for indices 1 through 6.
+
+<br>
 
 ### Localized fields
 
@@ -61,17 +69,25 @@ Fields `name_locN` store localized values for their corresponding base fields. T
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### completionFlags
 
 Bit flags controlling completion; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### groupFlags
 
 Bit flags controlling group; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### timeLimit
 
 The time limit value stored for this record.
+
+<br>
 
 ### order
 

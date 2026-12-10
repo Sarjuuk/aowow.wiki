@@ -37,13 +37,19 @@
 
 The record identifier for this lock record.
 
+<br>
+
 ### type[1-5]
 
 These fields store the indexed type values for indices 1 through 5.
 
+<br>
+
 ### properties[1-5]
 
 These fields store the indexed properties values for indices 1 through 5.
+
+<br>
 
 ### reqSkill[1-5]
 

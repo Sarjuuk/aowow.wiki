@@ -21,29 +21,43 @@
 
 Identifier for the associated arena team record. References [profiler_arena_team.id](db-profiler_arena_team#id).
 
+<br>
+
 ### profileId
 
 The character profile identifier for this record. References [profiler_profiles.id](db-profiler_profiles#id).
+
+<br>
 
 ### captain
 
 The captain value stored for this record.
 
+<br>
+
 ### weekGames
 
 The week games value stored for this record.
+
+<br>
 
 ### weekWins
 
 The week wins value stored for this record.
 
+<br>
+
 ### seasonGames
 
 The season games value stored for this record.
 
+<br>
+
 ### seasonWins
 
 The season wins value stored for this record.
+
+<br>
 
 ### personalRating
 

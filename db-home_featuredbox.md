@@ -32,37 +32,55 @@
 
 The row identifier for this record.
 
+<br>
+
 ### editorId
 
 Identifier for the associated editor record. References [account.id](db-account#id).
+
+<br>
 
 ### editDate
 
 The edit date value stored for this record.
 
+<br>
+
 ### startDate
 
 The start date value stored for this record.
+
+<br>
 
 ### endDate
 
 The end date value stored for this record.
 
+<br>
+
 ### extraWide
 
 The extra wide value stored for this record.
+
+<br>
 
 ### boxBG
 
 The box bg value stored for this record.
 
+<br>
+
 ### altHomeLogo
 
 The alt home logo value stored for this record.
 
+<br>
+
 ### altHeaderLogo
 
 The alt header logo value stored for this record.
+
+<br>
 
 ### text_locN
 

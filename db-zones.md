@@ -43,81 +43,121 @@
 
 Zone Id
 
+<br>
+
 ### mapId
 
 Map Identifier
+
+<br>
 
 ### mapIdBak
 
 The map id bak value stored for this record.
 
+<br>
+
 ### parentArea
 
 The parent area value stored for this record.
+
+<br>
 
 ### category
 
 The category identifier for this record.
 
+<br>
+
 ### flags
 
 The bit flags for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### faction
 
 The faction identifier for this record.
+
+<br>
 
 ### expansion
 
 The expansion value stored for this record.
 
+<br>
+
 ### type
 
 The entity type or category for this record.
+
+<br>
 
 ### maxPlayer
 
 The maximum player allowed for this record.
 
+<br>
+
 ### itemLevelReqN
 
 The item level req n value stored for this record.
+
+<br>
 
 ### itemLevelReqH
 
 The item level req h value stored for this record.
 
+<br>
+
 ### levelReq
 
 The level req value stored for this record.
+
+<br>
 
 ### levelReqLFG
 
 The level req lfg value stored for this record.
 
+<br>
+
 ### levelHeroic
 
 The level heroic value stored for this record.
+
+<br>
 
 ### levelMin
 
 The level min value stored for this record.
 
+<br>
+
 ### levelMax
 
 The level max value stored for this record.
+
+<br>
 
 ### attunementsN
 
 space separated; type:typeId
 
+<br>
+
 ### attunementsH
 
 space separated; type:typeId
+
+<br>
 
 ### name_locN
 

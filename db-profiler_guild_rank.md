@@ -16,9 +16,13 @@
 
 The guild identifier for this record. References [profiler_guild.id](db-profiler_guild#id).
 
+<br>
+
 ### rank
 
 The rank or ordering value for this record.
+
+<br>
 
 ### name
 

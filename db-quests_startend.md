@@ -22,17 +22,25 @@
 
 The entity type or category for this record.
 
+<br>
+
 ### typeId
 
 The identifier of the entity selected by type for this record.
+
+<br>
 
 ### questId
 
 The quest identifier for this record. References [quests.id](db-quests#id).
 
+<br>
+
 ### method
 
 &0x1: starts; &0x2:ends
+
+<br>
 
 ### eventId
 

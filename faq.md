@@ -1,5 +1,7 @@
 # Troubleshooting
 
+<br>
+
 ### Q: The Page appears white, without any styles.  
 > The static content is not being displayed. You are either using SSL and AoWoW is unable to detect it or STATIC_HOST is not defined properly. Either way this can be fixed via config `php aowow --configure`
 

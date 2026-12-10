@@ -189,212 +189,326 @@
 
 The row identifier for this record.
 
+<br>
+
 ### questType
 
 The quest type value stored for this record.
+
+<br>
 
 ### level
 
 The level for this record.
 
+<br>
+
 ### minLevel
 
 The minimum level allowed for this record.
+
+<br>
 
 ### maxLevel
 
 The maximum level allowed for this record.
 
+<br>
+
 ### questSortId
 
 Identifier for the associated quest sort record.
+
+<br>
 
 ### questSortIdBak
 
 The quest sort id bak value stored for this record.
 
+<br>
+
 ### questInfoId
 
 Identifier for the associated quest info record.
+
+<br>
 
 ### suggestedPlayers
 
 The suggested players value stored for this record.
 
+<br>
+
 ### timeLimit
 
 The time limit value stored for this record.
+
+<br>
 
 ### eventId
 
 Identifier for the associated event record.
 
+<br>
+
 ### prevQuestId
 
 Identifier for the associated prev quest record. References [quests.id](db-quests#id).
+
+<br>
 
 ### nextQuestId
 
 Identifier for the associated next quest record. References [quests.id](db-quests#id).
 
+<br>
+
 ### breadcrumbForQuestId
 
 Identifier for the associated breadcrumb for quest record. References [quests.id](db-quests#id).
+
+<br>
 
 ### exclusiveGroup
 
 The exclusive group value stored for this record.
 
+<br>
+
 ### nextQuestIdChain
 
 The next quest id chain value stored for this record. References [quests.id](db-quests#id).
+
+<br>
 
 ### flags
 
 The bit flags for this record.
 
+<br>
+
 ### specialFlags
 
 Bit flags controlling special; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### reqClassMask
 
 Bit flags controlling req class; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### reqRaceMask
 
 Bit flags controlling req race; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### reqSkillId
 
 Identifier for the associated req skill record.
+
+<br>
 
 ### reqSkillPoints
 
 The req skill points value stored for this record.
 
+<br>
+
 ### reqFactionId[1-2]
 
 These fields store the indexed req faction id values for indices 1 through 2. References [factions.id](db-factions#id).
+
+<br>
 
 ### reqFactionValue[1-2]
 
 These fields store the indexed req faction value values for indices 1 through 2.
 
+<br>
+
 ### reqMinRepFaction
 
 The req min rep faction value stored for this record.
+
+<br>
 
 ### reqMaxRepFaction
 
 The req max rep faction value stored for this record.
 
+<br>
+
 ### reqMinRepValue
 
 The req min rep value value stored for this record.
+
+<br>
 
 ### reqMaxRepValue
 
 The req max rep value value stored for this record.
 
+<br>
+
 ### reqPlayerKills
 
 The req player kills value stored for this record.
+
+<br>
 
 ### sourceItemId
 
 Identifier for the associated source item record. References [items.id](db-items#id).
 
+<br>
+
 ### sourceItemCount
 
 The source item count value stored for this record.
+
+<br>
 
 ### sourceSpellId
 
 Identifier for the associated source spell record. References [spell.id](db-spell#id).
 
+<br>
+
 ### rewardXPId
 
 The reward xpid value stored for this record.
+
+<br>
 
 ### rewardXP
 
 The reward xp value stored for this record.
 
+<br>
+
 ### rewardOrReqMoney
 
 The reward or req money value stored for this record.
+
+<br>
 
 ### rewardMoneyMaxLevel
 
 The reward money max level value stored for this record.
 
+<br>
+
 ### rewardSpell
 
 The reward spell value stored for this record.
+
+<br>
 
 ### rewardSpellCast
 
 The reward spell cast value stored for this record.
 
+<br>
+
 ### rewardHonorPoints
 
 The reward honor points value stored for this record.
+
+<br>
 
 ### rewardMailTemplateId
 
 Identifier for the associated reward mail template record.
 
+<br>
+
 ### rewardMailDelay
 
 The reward mail delay value stored for this record.
+
+<br>
 
 ### rewardTitleId
 
 Identifier for the associated reward title record. References [titles.id](db-titles#id).
 
+<br>
+
 ### rewardTalents
 
 The reward talents value stored for this record.
+
+<br>
 
 ### rewardArenaPoints
 
 The reward arena points value stored for this record.
 
+<br>
+
 ### rewardItemId[1-4]
 
 These fields store the indexed reward item id values for indices 1 through 4. References [items.id](db-items#id).
+
+<br>
 
 ### rewardItemCount[1-4]
 
 These fields store the indexed reward item count values for indices 1 through 4.
 
+<br>
+
 ### rewardChoiceItemId[1-6]
 
 These fields store the indexed reward choice item id values for indices 1 through 6. References [items.id](db-items#id).
+
+<br>
 
 ### rewardChoiceItemCount[1-6]
 
 These fields store the indexed reward choice item count values for indices 1 through 6.
 
+<br>
+
 ### rewardFactionId[1-5]
 
 faction id from Faction.dbc in this case. This meaning applies to indices 1 through 5. References [factions.id](db-factions#id).
+
+<br>
 
 ### rewardFactionValue[1-5]
 
 These fields store the indexed reward faction value values for indices 1 through 5.
 
+<br>
+
 ### name_locN
+<br>
+
 ### objectives_locN
+<br>
+
 ### details_locN
+<br>
+
 ### end_locN
+<br>
+
 ### offerReward_locN
+<br>
+
 ### requestItems_locN
+<br>
+
 ### completed_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -408,29 +522,43 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### reqNpcOrGo[1-4]
 
 These fields store the indexed req npc or go values for indices 1 through 4.
+
+<br>
 
 ### reqNpcOrGoCount[1-4]
 
 These fields store the indexed req npc or go count values for indices 1 through 4.
 
+<br>
+
 ### reqSourceItemId[1-4]
 
 These fields store the indexed req source item id values for indices 1 through 4. References [items.id](db-items#id).
+
+<br>
 
 ### reqSourceItemCount[1-4]
 
 These fields store the indexed req source item count values for indices 1 through 4.
 
+<br>
+
 ### reqItemId[1-6]
 
 These fields store the indexed req item id values for indices 1 through 6. References [items.id](db-items#id).
 
+<br>
+
 ### reqItemCount[1-6]
 
 These fields store the indexed req item count values for indices 1 through 6.
+
+<br>
 
 ### objectiveTextN_locM
 

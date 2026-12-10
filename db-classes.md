@@ -35,13 +35,19 @@
 
 The row identifier for this record.
 
+<br>
+
 ### fileString
 
 The file string value stored for this record.
 
+<br>
+
 ### iconId
 
 The icon identifier for this record. References [icons.id](db-icons#id).
+
+<br>
 
 ### name_locN
 
@@ -56,37 +62,55 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### powerType
 
 The power type value stored for this record.
+
+<br>
 
 ### raceMask
 
 Bit flags controlling race; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### roles
 
 The roles value stored for this record.
+
+<br>
 
 ### skills
 
 The skills value stored for this record.
 
+<br>
+
 ### flags
 
 The bit flags for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### weaponTypeMask
 
 Bit flags controlling weapon type; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### armorTypeMask
 
 Bit flags controlling armor type; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### expansion
 

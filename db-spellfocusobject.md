@@ -28,6 +28,8 @@
 
 The record identifier for this spellfocusobject record.
 
+<br>
+
 ### name_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:

@@ -16,9 +16,13 @@
 
 The owning account identifier for this record. References [account.id](db-account#id).
 
+<br>
+
 ### name
 
 The name for this record.
+
+<br>
 
 ### data
 

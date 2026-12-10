@@ -23,17 +23,25 @@
 
 The row identifier for this record.
 
+<br>
+
 ### rev
 
 The rev value stored for this record.
+
+<br>
 
 ### date
 
 The date or timestamp for this record.
 
+<br>
+
 ### userId
 
 The owning account identifier for this record. References [account.id](db-account#id).
+
+<br>
 
 ### status
 
@@ -47,6 +55,8 @@ Guide state recorded in this revision:
 | 3 | Approved |
 | 4 | Rejected |
 | 5 | Archived |
+
+<br>
 
 ### msg
 

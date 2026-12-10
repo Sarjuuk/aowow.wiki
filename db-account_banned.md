@@ -20,25 +20,37 @@
 
 The row identifier for this record.
 
+<br>
+
 ### userId
 
 affected accountId References [account.id](db-account#id).
+
+<br>
 
 ### staffId
 
 executive accountId References [account.id](db-account#id).
 
+<br>
+
 ### typeMask
 
 ACC_BAN_*
+
+<br>
 
 ### start
 
 unixtime
 
+<br>
+
 ### end
 
 automatic unban @ unixtime
+
+<br>
 
 ### reason
 

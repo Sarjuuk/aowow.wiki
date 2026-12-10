@@ -34,65 +34,97 @@
 
 Comment ID
 
+<br>
+
 ### type
 
 Type of Page
+
+<br>
 
 ### typeId
 
 ID Of Page
 
+<br>
+
 ### userId
 
 User ID References [account.id](db-account#id).
+
+<br>
 
 ### roles
 
 The roles value stored for this record.
 
+<br>
+
 ### body
 
 Comment text
+
+<br>
 
 ### date
 
 Comment timestap
 
+<br>
+
 ### flags
 
 deleted, outofdate, sticky
+
+<br>
 
 ### replyTo
 
 Reply To, comment ID
 
+<br>
+
 ### editUserId
 
 Last Edit User ID References [account.id](db-account#id).
+
+<br>
 
 ### editDate
 
 Last Edit Time
 
+<br>
+
 ### editCount
 
 Count Of Edits
+
+<br>
 
 ### deleteUserId
 
 Identifier for the associated delete user record. References [account.id](db-account#id).
 
+<br>
+
 ### deleteDate
 
 The delete date value stored for this record.
+
+<br>
 
 ### responseUserId
 
 Identifier for the associated response user record. References [account.id](db-account#id).
 
+<br>
+
 ### responseBody
 
 The response body value stored for this record.
+
+<br>
 
 ### responseRoles
 

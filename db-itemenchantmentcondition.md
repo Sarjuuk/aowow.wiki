@@ -47,21 +47,31 @@
 
 The record identifier for this itemenchantmentcondition record.
 
+<br>
+
 ### ltOperandType[1-5]
 
 These fields store the indexed lt operand type values for indices 1 through 5.
+
+<br>
 
 ### ltOperand[1-5]
 
 These fields store the indexed lt operand values for indices 1 through 5.
 
+<br>
+
 ### operator[1-5]
 
 These fields store the indexed operator values for indices 1 through 5.
 
+<br>
+
 ### rtOperandType[1-5]
 
 These fields store the indexed rt operand type values for indices 1 through 5.
+
+<br>
 
 ### rtOperand[1-5]
 

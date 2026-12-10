@@ -37,37 +37,55 @@
 
 The row identifier for this record.
 
+<br>
+
 ### category
 
 The category identifier for this record.
+
+<br>
 
 ### classId
 
 The class identifier for this record. References [classes.id](db-classes#id).
 
+<br>
+
 ### specId
 
 Identifier for the associated spec record.
+
+<br>
 
 ### title
 
 title for menus + lists
 
+<br>
+
 ### name
 
 title for the page tiself
+
+<br>
 
 ### description
 
 The description text for this record.
 
+<br>
+
 ### url
 
 The URL for this record.
 
+<br>
+
 ### locale
 
 The locale identifier for this record.
+
+<br>
 
 ### status
 
@@ -82,41 +100,61 @@ Publication state:
 | 4 | Rejected |
 | 5 | Archived |
 
+<br>
+
 ### rev
 
 The rev value stored for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### roles
 
 The roles value stored for this record.
+
+<br>
 
 ### views
 
 The views value stored for this record.
 
+<br>
+
 ### userId
 
 The owning account identifier for this record. References [account.id](db-account#id).
+
+<br>
 
 ### date
 
 The date or timestamp for this record.
 
+<br>
+
 ### approveUserId
 
 Identifier for the associated approve user record. References [account.id](db-account#id).
+
+<br>
 
 ### approveDate
 
 The approve date value stored for this record.
 
+<br>
+
 ### deleteUserId
 
 Identifier for the associated delete user record. References [account.id](db-account#id).
+
+<br>
 
 ### deleteData
 

@@ -38,19 +38,29 @@
 
 The row identifier for this record.
 
+<br>
+
 ### typeCat
 
 The type cat value stored for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### categoryId
 
 Identifier for the associated category record.
 
+<br>
+
 ### name_locN
+<br>
+
 ### description_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -64,21 +74,31 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### iconId
 
 The icon identifier for this record. References [icons.id](db-icons#id).
+
+<br>
 
 ### iconIdBak
 
 The icon id bak value stored for this record.
 
+<br>
+
 ### professionMask
 
 Bit flags controlling profession; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### recipeSubClass
 
 The recipe sub class value stored for this record.
+
+<br>
 
 ### specializations
 

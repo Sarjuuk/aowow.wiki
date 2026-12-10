@@ -73,15 +73,23 @@
 
 The row identifier for this record.
 
+<br>
+
 ### refSetId
 
 Identifier for the associated ref set record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### name_locN
+<br>
+
 ### bonusText_locN
 
 Fields  store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -95,73 +103,109 @@ Fields  store localized values for their corresponding base fields. The numeric 
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### item[1-10]
 
 These fields store the indexed item values for indices 1 through 10. References [items.id](db-items#id).
+
+<br>
 
 ### spell[1-8]
 
 These fields store the indexed spell values for indices 1 through 8.
 
+<br>
+
 ### bonus[1-8]
 
 These fields store the indexed bonus values for indices 1 through 8.
+
+<br>
 
 ### npieces
 
 The npieces value stored for this record.
 
+<br>
+
 ### minLevel
 
 The minimum level allowed for this record.
+
+<br>
 
 ### maxLevel
 
 The maximum level allowed for this record.
 
+<br>
+
 ### minReqLevel
 
 The minimum req level allowed for this record.
+
+<br>
 
 ### maxReqLevel
 
 The maximum req level allowed for this record.
 
+<br>
+
 ### expansion
 
 The expansion value stored for this record.
+
+<br>
 
 ### side
 
 The side value stored for this record.
 
+<br>
+
 ### classMask
 
 Bit flags controlling class; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### heroic
 
 bool
 
+<br>
+
 ### quality
 
 The quality value for this record.
+
+<br>
 
 ### type
 
 g_itemset_types
 
+<br>
+
 ### contentGroup
 
 g_itemset_notes
+
+<br>
 
 ### eventId
 
 Identifier for the associated event record.
 
+<br>
+
 ### skillId
 
 Identifier for the associated skill record.
+
+<br>
 
 ### skillLevel
 

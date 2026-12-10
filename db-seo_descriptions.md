@@ -21,13 +21,19 @@
 
 The page value stored for this record.
 
+<br>
+
 ### locale
 
 The locale identifier for this record.
 
+<br>
+
 ### description
 
 The description text for this record.
+
+<br>
 
 ### comment
 

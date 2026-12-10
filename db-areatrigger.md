@@ -23,21 +23,31 @@
 
 The row identifier for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
+
+<br>
 
 ### type
 
 The entity type or category for this record.
 
+<br>
+
 ### orientation
 
 The orientation value stored for this record.
 
+<br>
+
 ### name
 
 The name for this record.
+
+<br>
 
 ### quest
 

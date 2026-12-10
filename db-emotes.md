@@ -56,42 +56,68 @@
 
 The row identifier for this record.
 
+<br>
+
 ### cmd
 
 The cmd value stored for this record.
+
+<br>
 
 ### isAnimated
 
 The is animated value stored for this record.
 
+<br>
+
 ### flags
 
 The bit flags for this record.
+
+<br>
 
 ### parentEmote
 
 The parent emote value stored for this record. References [emotes.id](db-emotes#id).
 
+<br>
+
 ### soundId
 
 The sound identifier for this record. References [sounds.id](db-sounds#id).
+
+<br>
 
 ### state
 
 The state for this record.
 
+<br>
+
 ### stateParam
 
 The state param value stored for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### extToExt_locN
+<br>
+
 ### extToMe_locN
+<br>
+
 ### extToNone_locN
+<br>
+
 ### meToExt_locN
+<br>
+
 ### meToNone_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:

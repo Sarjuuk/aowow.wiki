@@ -27,53 +27,79 @@
 
 The row identifier for this record.
 
+<br>
+
 ### realm
 
 The realm value stored for this record.
+
+<br>
 
 ### realmGUID
 
 The realm guid value stored for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
+
+<br>
 
 ### stub
 
 guild stub needs resync
 
+<br>
+
 ### name
 
 The name for this record.
+
+<br>
 
 ### nameUrl
 
 The name url value stored for this record.
 
+<br>
+
 ### emblemStyle
 
 The emblem style value stored for this record.
+
+<br>
 
 ### emblemColor
 
 The emblem color value stored for this record.
 
+<br>
+
 ### borderStyle
 
 The border style value stored for this record.
+
+<br>
 
 ### borderColor
 
 The border color value stored for this record.
 
+<br>
+
 ### backgroundColor
 
 The background color value stored for this record.
 
+<br>
+
 ### info
 
 The info value stored for this record.
+
+<br>
 
 ### createDate
 

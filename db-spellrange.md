@@ -33,25 +33,37 @@
 
 The record identifier for this spellrange record.
 
+<br>
+
 ### rangeMinHostile
 
 The source DBC's range min hostile value for this spellrange record.
+
+<br>
 
 ### rangeMinFriend
 
 The source DBC's range min friend value for this spellrange record.
 
+<br>
+
 ### rangeMaxHostile
 
 The source DBC's range max hostile value for this spellrange record.
+
+<br>
 
 ### rangeMaxFriend
 
 The source DBC's range max friend value for this spellrange record.
 
+<br>
+
 ### rangeType
 
 The source DBC's range type value for this spellrange record.
+
+<br>
 
 ### name_locN
 

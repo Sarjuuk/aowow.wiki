@@ -20,21 +20,31 @@
 
 The realm value stored for this record.
 
+<br>
+
 ### realmGUID
 
 The realm guid value stored for this record.
+
+<br>
 
 ### type
 
 The entity type or category for this record.
 
+<br>
+
 ### typeId
 
 The identifier of the entity selected by type for this record.
 
+<br>
+
 ### lastUpdated
 
 The timestamp when the record was last updated. It is set on insert and updated when the row changes.
+
+<br>
 
 ### status
 
@@ -46,6 +56,8 @@ Profiler sync state:
 | 2 | Being processed |
 | 3 | Ready |
 | 4 | Error |
+
+<br>
 
 ### errorCode
 

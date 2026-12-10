@@ -16,9 +16,13 @@
 
 The owning account identifier for this record. References [account.id](db-account#id).
 
+<br>
+
 ### type
 
 The entity type or category for this record.
+
+<br>
 
 ### typeId
 

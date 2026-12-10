@@ -205,293 +205,443 @@
 
 The row identifier for this record.
 
+<br>
+
 ### category
 
 The category identifier for this record.
+
+<br>
 
 ### dispelType
 
 The dispel type value stored for this record.
 
+<br>
+
 ### mechanic
 
 The mechanic value stored for this record.
+
+<br>
 
 ### attributes[0-7]
 
 These fields store the indexed attributes values for indices 0 through 7.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
+
+<br>
 
 ### typeCat
 
 The type cat value stored for this record.
 
+<br>
+
 ### stanceMask
 
 Bit flags controlling stance; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### stanceMaskNot
 
 Bit flags controlling stance  not; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### targets
 
 The targets value stored for this record.
+
+<br>
 
 ### spellFocusObject
 
 The spell focus object value stored for this record. References [spellfocusobject.id](db-spellfocusobject#id).
 
+<br>
+
 ### casterAuraSpell
 
 The caster aura spell value stored for this record. References [spell.id](db-spell#id).
+
+<br>
 
 ### targetAuraSpell
 
 The target aura spell value stored for this record. References [spell.id](db-spell#id).
 
+<br>
+
 ### casterAuraSpellNot
 
 The caster aura spell not value stored for this record. References [spell.id](db-spell#id).
+
+<br>
 
 ### targetAuraSpellNot
 
 The target aura spell not value stored for this record. References [spell.id](db-spell#id).
 
+<br>
+
 ### castTimeId
 
 Identifier for the associated cast time record.
+
+<br>
 
 ### recoveryTime
 
 The recovery time value stored for this record.
 
+<br>
+
 ### recoveryCategory
 
 The recovery category value stored for this record.
+
+<br>
 
 ### startRecoveryTime
 
 The start recovery time value stored for this record.
 
+<br>
+
 ### startRecoveryCategory
 
 The start recovery category value stored for this record.
+
+<br>
 
 ### procChance
 
 The proc chance value stored for this record.
 
+<br>
+
 ### procCharges
 
 The proc charges value stored for this record.
+
+<br>
 
 ### procCustom
 
 The proc custom value stored for this record.
 
+<br>
+
 ### procCooldown
 
 The proc cooldown value stored for this record.
+
+<br>
 
 ### maxLevel
 
 The maximum level allowed for this record.
 
+<br>
+
 ### baseLevel
 
 The base level value stored for this record.
+
+<br>
 
 ### spellLevel
 
 The spell level value stored for this record.
 
+<br>
+
 ### talentLevel
 
 The talent level value stored for this record.
+
+<br>
 
 ### durationId
 
 Identifier for the associated duration record.
 
+<br>
+
 ### powerType
 
 The power type value stored for this record.
+
+<br>
 
 ### powerCost
 
 The power cost value stored for this record.
 
+<br>
+
 ### powerCostPerLevel
 
 The power cost per level value stored for this record.
+
+<br>
 
 ### powerCostPercent
 
 The power cost percent value stored for this record.
 
+<br>
+
 ### powerPerSecond
 
 The power per second value stored for this record.
+
+<br>
 
 ### powerPerSecondPerLevel
 
 The power per second per level value stored for this record.
 
+<br>
+
 ### powerGainRunicPower
 
 The power gain runic power value stored for this record.
+
+<br>
 
 ### powerCostRunes
 
 The power cost runes value stored for this record.
 
+<br>
+
 ### rangeId
 
 Identifier for the associated range record.
+
+<br>
 
 ### stackAmount
 
 The stack amount value stored for this record.
 
+<br>
+
 ### tool[1-2]
 
 These fields store the indexed tool values for indices 1 through 2.
+
+<br>
 
 ### toolCategory[1-2]
 
 These fields store the indexed tool category values for indices 1 through 2.
 
+<br>
+
 ### reagent[1-8]
 
 These fields store the indexed reagent values for indices 1 through 8.
+
+<br>
 
 ### reagentCount[1-8]
 
 These fields store the indexed reagent count values for indices 1 through 8.
 
+<br>
+
 ### equippedItemClass
 
 The equipped item class value stored for this record.
+
+<br>
 
 ### equippedItemSubClassMask
 
 Bit flags controlling equipped item sub class; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### equippedItemInventoryTypeMask
 
 Bit flags controlling equipped item inventory type; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### effect[1-3]Id
 
 Identifier for the associated effect record. This meaning applies to indices 1 through 3.
 
+<br>
+
 ### effect[1-3]DieSides
 
 These fields store the indexed effect die sides values for indices 1 through 3.
+
+<br>
 
 ### effect[1-3]RealPointsPerLevel
 
 These fields store the indexed effect real points per level values for indices 1 through 3.
 
+<br>
+
 ### effect[1-3]BasePoints
 
 These fields store the indexed effect base points values for indices 1 through 3.
+
+<br>
 
 ### effect[1-3]Mechanic
 
 These fields store the indexed effect mechanic values for indices 1 through 3.
 
+<br>
+
 ### effect[1-3]ImplicitTargetA
 
 These fields store the indexed effect implicit target a values for indices 1 through 3.
+
+<br>
 
 ### effect[1-3]ImplicitTargetB
 
 These fields store the indexed effect implicit target b values for indices 1 through 3.
 
+<br>
+
 ### effect[1-3]RadiusMin
 
 These fields store the indexed effect radius min values for indices 1 through 3.
+
+<br>
 
 ### effect[1-3]RadiusMax
 
 These fields store the indexed effect radius max values for indices 1 through 3.
 
+<br>
+
 ### effect[1-3]AuraId
 
 Identifier for the associated effect aura record. This meaning applies to indices 1 through 3.
+
+<br>
 
 ### effect[1-3]Periode
 
 These fields store the indexed effect periode values for indices 1 through 3.
 
+<br>
+
 ### effect[1-3]ValueMultiplier
 
 These fields store the indexed effect value multiplier values for indices 1 through 3.
+
+<br>
 
 ### effect[1-3]ChainTarget
 
 These fields store the indexed effect chain target values for indices 1 through 3.
 
+<br>
+
 ### effect[1-3]CreateItemId
 
 Identifier for the associated effect create item record. This meaning applies to indices 1 through 3. References [items.id](db-items#id).
+
+<br>
 
 ### effect[1-3]MiscValue
 
 These fields store the indexed effect misc value values for indices 1 through 3.
 
+<br>
+
 ### effect[1-3]MiscValueB
 
 These fields store the indexed effect misc value b values for indices 1 through 3.
+
+<br>
 
 ### effect[1-3]TriggerSpell
 
 These fields store the indexed effect trigger spell values for indices 1 through 3.
 
+<br>
+
 ### effect[1-3]PointsPerComboPoint
 
 These fields store the indexed effect points per combo point values for indices 1 through 3.
+
+<br>
 
 ### effect[1-3]SpellClassMask[A-C]
 
 Bit flags controlling effect spell class a - c; interpretation depends on the consuming game-data field. This meaning applies to indices 1 through 3.
 
+<br>
+
 ### effect[1-3]DamageMultiplier
 
 These fields store the indexed effect damage multiplier values for indices 1 through 3.
+
+<br>
 
 ### effect[1-3]BonusMultiplier
 
 These fields store the indexed effect bonus multiplier values for indices 1 through 3.
 
+<br>
+
 ### iconId
 
 The icon identifier for this record. References [icons.id](db-icons#id).
+
+<br>
 
 ### iconIdBak
 
 The icon id bak value stored for this record.
 
+<br>
+
 ### iconIdAlt
 
 The icon id alt value stored for this record.
+
+<br>
 
 ### rankNo
 
 The rank no value stored for this record.
 
+<br>
+
 ### spellVisualId
 
 Identifier for the associated spell visual record.
 
+<br>
+
 ### name_locN
+<br>
+
 ### rank_locN
+<br>
+
 ### description_locN
+<br>
+
 ### buff_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -505,77 +655,115 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### maxTargetLevel
 
 The maximum target level allowed for this record.
+
+<br>
 
 ### spellFamilyId
 
 Identifier for the associated spell family record.
 
+<br>
+
 ### spellFamilyFlags[1-3]
 
 Bit flags controlling spell family; interpretation depends on the consuming game-data field. This meaning applies to indices 1 through 3.
+
+<br>
 
 ### maxAffectedTargets
 
 The maximum affected targets allowed for this record.
 
+<br>
+
 ### damageClass
 
 The damage class value stored for this record.
+
+<br>
 
 ### minFactionId
 
 Identifier for the associated min faction record. References [factions.id](db-factions#id).
 
+<br>
+
 ### minReputation
 
 The minimum reputation allowed for this record.
+
+<br>
 
 ### skillLine1
 
 The skill line1 value stored for this record.
 
+<br>
+
 ### skillLine2OrMask
 
 Bit flags controlling skill line2 or; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### reqRaceMask
 
 Bit flags controlling req race; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### reqClassMask
 
 Bit flags controlling req class; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### reqSpellId
 
 Identifier for the associated req spell record. References [spell.id](db-spell#id).
 
+<br>
+
 ### reqSkillLevel
 
 The req skill level value stored for this record.
+
+<br>
 
 ### learnedAt
 
 The learned at value stored for this record.
 
+<br>
+
 ### skillLevelGrey
 
 The skill level grey value stored for this record.
+
+<br>
 
 ### skillLevelYellow
 
 The skill level yellow value stored for this record.
 
+<br>
+
 ### schoolMask
 
 Bit flags controlling school; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### spellDescriptionVariableId
 
 Identifier for the associated spell description variable record.
+
+<br>
 
 ### trainingCost
 

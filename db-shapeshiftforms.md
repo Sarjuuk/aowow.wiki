@@ -27,25 +27,37 @@
 
 The row identifier for this record.
 
+<br>
+
 ### flags
 
 The bit flags for this record.
+
+<br>
 
 ### creatureType
 
 The creature type value stored for this record.
 
+<br>
+
 ### displayIdA
 
 The display id a value stored for this record.
+
+<br>
 
 ### displayIdH
 
 The display id h value stored for this record.
 
+<br>
+
 ### spellId[1-8]
 
 These fields store the indexed spell id values for indices 1 through 8. References [spell.id](db-spell#id).
+
+<br>
 
 ### comment
 

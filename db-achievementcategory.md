@@ -20,9 +20,13 @@
 
 The row identifier for this record.
 
+<br>
+
 ### parentCat
 
 The parent cat value stored for this record.
+
+<br>
 
 ### parentCat2
 

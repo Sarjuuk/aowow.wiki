@@ -23,21 +23,31 @@
 
 The row identifier for this record.
 
+<br>
+
 ### userId
 
 The owning account identifier for this record. References [account.id](db-account#id).
+
+<br>
 
 ### name
 
 The name for this record.
 
+<br>
+
 ### class
 
 The class identifier for this record. References [classes.id](db-classes#id).
 
+<br>
+
 ### orderIdx
 
 check how Profiler handles classes with more than 3 specs before modifying
+
+<br>
 
 ### icon
 

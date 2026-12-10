@@ -178,31 +178,47 @@
 
 The row identifier for this record.
 
+<br>
+
 ### class
 
 The class identifier for this record. References [classes.id](db-classes#id).
+
+<br>
 
 ### classBak
 
 The class bak value stored for this record.
 
+<br>
+
 ### subClass
 
 The sub class value stored for this record.
+
+<br>
 
 ### subClassBak
 
 The sub class bak value stored for this record.
 
+<br>
+
 ### soundOverrideSubclass
 
 The sound override subclass value stored for this record.
+
+<br>
 
 ### subSubClass
 
 The sub sub class value stored for this record.
 
+<br>
+
 ### name_locN
+<br>
+
 ### description_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -216,334 +232,508 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### iconId
 
 The icon identifier for this record. References [icons.id](db-icons#id).
+
+<br>
 
 ### displayId
 
 Identifier for the associated display record.
 
+<br>
+
 ### spellVisualId
 
 Identifier for the associated spell visual record.
+
+<br>
 
 ### itemVisualId
 
 Identifier for the associated item visual record.
 
+<br>
+
 ### quality
 
 The quality value for this record.
+
+<br>
 
 ### flags
 
 The bit flags for this record.
 
+<br>
+
 ### flagsExtra
 
 Bit flags controlling extra; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### buyCount
 
 The buy count value stored for this record.
 
+<br>
+
 ### buyPrice
 
 The buy price value stored for this record.
+
+<br>
 
 ### sellPrice
 
 The sell price value stored for this record.
 
+<br>
+
 ### repairPrice
 
 The repair price value stored for this record.
+
+<br>
 
 ### slot
 
 The slot number for this record.
 
+<br>
+
 ### slotBak
 
 The slot bak value stored for this record.
+
+<br>
 
 ### requiredClass
 
 The required class value stored for this record.
 
+<br>
+
 ### requiredRace
 
 The required race value stored for this record.
+
+<br>
 
 ### itemLevel
 
 The item level value stored for this record.
 
+<br>
+
 ### requiredLevel
 
 The required level value stored for this record.
+
+<br>
 
 ### requiredSkill
 
 The required skill value stored for this record.
 
+<br>
+
 ### requiredSkillRank
 
 The required skill rank value stored for this record.
+
+<br>
 
 ### requiredSpell
 
 The required spell value stored for this record.
 
+<br>
+
 ### requiredHonorRank
 
 The required honor rank value stored for this record.
+
+<br>
 
 ### requiredCityRank
 
 The required city rank value stored for this record.
 
+<br>
+
 ### requiredFaction
 
 The required faction value stored for this record.
+
+<br>
 
 ### requiredFactionRank
 
 The required faction rank value stored for this record.
 
+<br>
+
 ### maxCount
 
 The maximum count allowed for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### model
 
 The model value stored for this record.
+
+<br>
 
 ### stackable
 
 The stackable value stored for this record.
 
+<br>
+
 ### slots
 
 The slots value stored for this record.
+
+<br>
 
 ### statType[1-10]
 
 These fields store the indexed stat type values for indices 1 through 10.
 
+<br>
+
 ### statValue[1-10]
 
 These fields store the indexed stat value values for indices 1 through 10.
+
+<br>
 
 ### scalingStatDistribution
 
 The scaling stat distribution value stored for this record.
 
+<br>
+
 ### scalingStatValue
 
 The scaling stat value value stored for this record.
+
+<br>
 
 ### dmgMin[1-2]
 
 These fields store the indexed dmg min values for indices 1 through 2.
 
+<br>
+
 ### dmgMax[1-2]
 
 These fields store the indexed dmg max values for indices 1 through 2.
+
+<br>
 
 ### dmgType[1-2]
 
 These fields store the indexed dmg type values for indices 1 through 2.
 
+<br>
+
 ### delay
 
 The delay value stored for this record.
+
+<br>
 
 ### armor
 
 The armor value stored for this record.
 
+<br>
+
 ### armorDamageModifier
 
 The armor damage modifier value stored for this record.
+
+<br>
 
 ### block
 
 The block value stored for this record.
 
+<br>
+
 ### resHoly
+<br>
+
 ### resFire
+<br>
+
 ### resNature
+<br>
+
 ### resFrost
+<br>
+
 ### resShadow
+<br>
+
 ### resArcane
 
 The magic school resistance value stored for this record.
+
+<br>
 
 ### ammoType
 
 The ammo type value stored for this record.
 
+<br>
+
 ### rangedModRange
 
 The ranged mod range value stored for this record.
+
+<br>
 
 ### spellId[1-5]
 
 These fields store the indexed spell id values for indices 1 through 5. References [spell.id](db-spell#id).
 
+<br>
+
 ### spellTrigger[1-5]
 
 These fields store the indexed spell trigger values for indices 1 through 5.
+
+<br>
 
 ### spellCharges[1-5]
 
 These fields store the indexed spell charges values for indices 1 through 5.
 
+<br>
+
 ### spellppmRate[1-5]
 
 These fields store the indexed spellppm rate values for indices 1 through 5.
+
+<br>
 
 ### spellCooldown[1-5]
 
 These fields store the indexed spell cooldown values for indices 1 through 5.
 
+<br>
+
 ### spellCategory[1-5]
 
 These fields store the indexed spell category values for indices 1 through 5.
+
+<br>
 
 ### spellCategoryCooldown[1-5]
 
 These fields store the indexed spell category cooldown values for indices 1 through 5.
 
+<br>
+
 ### bonding
 
 The bonding value stored for this record.
+
+<br>
 
 ### pageTextId
 
 Identifier for the associated page text record.
 
+<br>
+
 ### languageId
 
 Identifier for the associated language record.
+
+<br>
 
 ### startQuest
 
 The start quest value stored for this record.
 
+<br>
+
 ### lockId
 
 Identifier for the associated lock record.
+
+<br>
 
 ### material
 
 The material value stored for this record.
 
+<br>
+
 ### randomEnchant
 
 The random enchant value stored for this record.
+
+<br>
 
 ### itemset
 
 The itemset value stored for this record.
 
+<br>
+
 ### durability
 
 The durability value stored for this record.
+
+<br>
 
 ### area
 
 The area value stored for this record.
 
+<br>
+
 ### map
 
 The map identifier for this record.
+
+<br>
 
 ### bagFamily
 
 The bag family value stored for this record.
 
+<br>
+
 ### totemCategory
 
 The totem category value stored for this record.
+
+<br>
 
 ### socketColor[1-3]
 
 These fields store the indexed socket color values for indices 1 through 3.
 
+<br>
+
 ### socketContent[1-3]
 
 These fields store the indexed socket content values for indices 1 through 3.
+
+<br>
 
 ### socketBonus
 
 The socket bonus value stored for this record.
 
+<br>
+
 ### gemColorMask
 
 Bit flags controlling gem color; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### requiredDisenchantSkill
 
 The required disenchant skill value stored for this record.
 
+<br>
+
 ### disenchantId
 
 Identifier for the associated disenchant record.
+
+<br>
 
 ### duration
 
 The duration for this record.
 
+<br>
+
 ### itemLimitCategory
 
 The item limit category value stored for this record.
+
+<br>
 
 ### eventId
 
 Identifier for the associated event record.
 
+<br>
+
 ### scriptName
 
 The script name value stored for this record.
+
+<br>
 
 ### foodType
 
 The food type value stored for this record.
 
+<br>
+
 ### gemEnchantmentId
 
 Identifier for the associated gem enchantment record.
+
+<br>
 
 ### minMoneyLoot
 
 The minimum money loot allowed for this record.
 
+<br>
+
 ### maxMoneyLoot
 
 The maximum money loot allowed for this record.
+
+<br>
 
 ### pickUpSoundId
 
 Identifier for the associated pick up sound record. References [sounds.id](db-sounds#id).
 
+<br>
+
 ### dropDownSoundId
 
 Identifier for the associated drop down sound record. References [sounds.id](db-sounds#id).
+
+<br>
 
 ### sheatheSoundId
 
 Identifier for the associated sheathe sound record. References [sounds.id](db-sounds#id).
 
+<br>
+
 ### unsheatheSoundId
 
 Identifier for the associated unsheathe sound record. References [sounds.id](db-sounds#id).
+
+<br>
 
 ### flagsCustom
 

@@ -23,6 +23,8 @@
 
 The record identifier for this spellvariables record.
 
+<br>
+
 ### vars
 
 The source DBC's vars value for this spellvariables record.

@@ -20,9 +20,13 @@
 
 The row identifier for this record.
 
+<br>
+
 ### locale
 
 The locale identifier for this record.
+
+<br>
 
 ### nName
 

@@ -29,29 +29,43 @@
 
 The record identifier for this dungeonmap record.
 
+<br>
+
 ### mapId
 
 The map identifier for this dungeonmap record.
+
+<br>
 
 ### floor
 
 The source DBC's floor value for this dungeonmap record.
 
+<br>
+
 ### minY
 
 The source DBC's min y value for this dungeonmap record.
+
+<br>
 
 ### maxY
 
 The source DBC's max y value for this dungeonmap record.
 
+<br>
+
 ### minX
 
 The source DBC's min x value for this dungeonmap record.
 
+<br>
+
 ### maxX
 
 The source DBC's max x value for this dungeonmap record.
+
+<br>
 
 ### worldMapAreaId
 

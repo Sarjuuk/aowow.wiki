@@ -42,33 +42,49 @@
 
 The row identifier for this record.
 
+<br>
+
 ### charges
 
 The charges value stored for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### procChance
 
 The proc chance value stored for this record.
+
+<br>
 
 ### ppmRate
 
 The ppm rate value stored for this record.
 
+<br>
+
 ### type[1-3]
 
 These fields store the indexed type values for indices 1 through 3.
+
+<br>
 
 ### amount[1-3]
 
 These fields store the indexed amount values for indices 1 through 3.
 
+<br>
+
 ### object[1-3]
 
 These fields store the indexed object values for indices 1 through 3.
+
+<br>
 
 ### name_locN
 
@@ -83,21 +99,31 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### itemVisualId
 
 Identifier for the associated item visual record.
+
+<br>
 
 ### conditionId
 
 Identifier for the associated condition record.
 
+<br>
+
 ### skillLine
 
 The skill line value stored for this record. References [skillline.id](db-skillline#id).
 
+<br>
+
 ### skillLevel
 
 The skill level value stored for this record.
+
+<br>
 
 ### requiredLevel
 

@@ -51,68 +51,104 @@
 
 The row identifier for this record.
 
+<br>
+
 ### faction
 
 The faction identifier for this record.
+
+<br>
 
 ### map
 
 The map identifier for this record.
 
+<br>
+
 ### chainId
 
 Identifier for the associated chain record.
+
+<br>
 
 ### chainPos
 
 The chain pos value stored for this record.
 
+<br>
+
 ### category
 
 The category identifier for this record.
+
+<br>
 
 ### parentCat
 
 The parent cat value stored for this record.
 
+<br>
+
 ### points
 
 The points value stored for this record.
+
+<br>
 
 ### orderInGroup
 
 The order in group value stored for this record.
 
+<br>
+
 ### iconId
 
 The icon identifier for this record. References [icons.id](db-icons#id).
+
+<br>
 
 ### iconIdBak
 
 The icon id bak value stored for this record.
 
+<br>
+
 ### flags
 
 The bit flags for this record.
+
+<br>
 
 ### reqCriteriaCount
 
 The req criteria count value stored for this record.
 
+<br>
+
 ### refAchievement
 
 The ref achievement value stored for this record.
+
+<br>
 
 ### itemExtra
 
 The item extra value stored for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### description_locN
+<br>
+
 ### name_locN
+<br>
+
 ### reward_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:

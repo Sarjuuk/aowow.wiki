@@ -23,37 +23,55 @@
 
 The timestamp when this error was last recorded. It is set on insert and updated when the row changes.
 
+<br>
+
 ### version
 
 The version value stored for this record.
+
+<br>
 
 ### occurences
 
 The number of times this error has been recorded.
 
+<br>
+
 ### phpError
 
 The php error value stored for this record.
+
+<br>
 
 ### file
 
 The file name or path for this record.
 
+<br>
+
 ### line
 
 The line value stored for this record.
+
+<br>
 
 ### query
 
 The query value stored for this record.
 
+<br>
+
 ### post
 
 The post value stored for this record.
 
+<br>
+
 ### userGroups
 
 The user groups value stored for this record.
+
+<br>
 
 ### message
 

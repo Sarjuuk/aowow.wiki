@@ -22,17 +22,25 @@
 
 10-player normal variant spell identifier; references [spell.id](db-spell#id).
 
+<br>
+
 ### normal25
 
 25-player normal variant spell identifier; references [spell.id](db-spell#id).
+
+<br>
 
 ### heroic10
 
 10-player heroic variant spell identifier; references [spell.id](db-spell#id).
 
+<br>
+
 ### heroic25
 
 25-player heroic variant spell identifier; references [spell.id](db-spell#id).
+
+<br>
 
 ### mapType
 

@@ -17,13 +17,19 @@
 
 The owning account identifier for this record. References [account.id](db-account#id).
 
+<br>
+
 ### type
 
 Entity type for the profiler entry identified by `typeId`.
 
+<br>
+
 ### typeId
 
 ID of the entity selected by `type`.
+
+<br>
 
 ### mode
 

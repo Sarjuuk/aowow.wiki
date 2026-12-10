@@ -23,21 +23,31 @@
 
 The row identifier for this record.
 
+<br>
+
 ### name
 
 The name for this record.
+
+<br>
 
 ### ambienceDay
 
 The ambience day value stored for this record.
 
+<br>
+
 ### ambienceNight
 
 The ambience night value stored for this record.
 
+<br>
+
 ### musicDay
 
 The music day value stored for this record.
+
+<br>
 
 ### musicNight
 

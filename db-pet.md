@@ -41,37 +41,55 @@
 
 The row identifier for this record.
 
+<br>
+
 ### category
 
 The category identifier for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### minLevel
 
 The minimum level allowed for this record.
+
+<br>
 
 ### maxLevel
 
 The maximum level allowed for this record.
 
+<br>
+
 ### foodMask
 
 Bit flags controlling food; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### type
 
 The entity type or category for this record.
 
+<br>
+
 ### exotic
 
 The exotic value stored for this record.
 
+<br>
+
 ### expansion
 
 The expansion value stored for this record.
+
+<br>
 
 ### name_locN
 
@@ -86,25 +104,37 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### iconId
 
 The icon identifier for this record. References [icons.id](db-icons#id).
+
+<br>
 
 ### skillLineId
 
 Identifier for the associated skill line record. References [skillline.id](db-skillline#id).
 
+<br>
+
 ### `spellId[1-4]`
 
 These fields store the indexed spell id values for indices 1 through 4. References [spell.id](db-spell#id).
+
+<br>
 
 ### armor
 
 The armor value stored for this record.
 
+<br>
+
 ### damage
 
 The damage value for this record.
+
+<br>
 
 ### health
 

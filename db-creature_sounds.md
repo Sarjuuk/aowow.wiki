@@ -47,117 +47,175 @@
 
 CreatureDisplayInfo.dbc/id
 
+<br>
+
 ### greeting
 
 The greeting value stored for this record.
+
+<br>
 
 ### farewell
 
 The farewell value stored for this record.
 
+<br>
+
 ### angry
 
 The angry value stored for this record.
+
+<br>
 
 ### exertion
 
 The exertion value stored for this record.
 
+<br>
+
 ### exertioncritical
 
 The exertioncritical value stored for this record.
+
+<br>
 
 ### injury
 
 The injury value stored for this record.
 
+<br>
+
 ### injurycritical
 
 The injurycritical value stored for this record.
+
+<br>
 
 ### death
 
 The death value stored for this record.
 
+<br>
+
 ### stun
 
 The stun value stored for this record.
+
+<br>
 
 ### stand
 
 The stand value stored for this record.
 
+<br>
+
 ### footstep
 
 The footstep value stored for this record.
+
+<br>
 
 ### aggro
 
 The aggro value stored for this record.
 
+<br>
+
 ### wingflap
 
 The wingflap value stored for this record.
+
+<br>
 
 ### wingglide
 
 The wingglide value stored for this record.
 
+<br>
+
 ### alert
 
 The alert value stored for this record.
+
+<br>
 
 ### fidget
 
 The fidget value stored for this record.
 
+<br>
+
 ### customattack
 
 The customattack value stored for this record.
+
+<br>
 
 ### loop
 
 The loop value stored for this record.
 
+<br>
+
 ### jumpstart
 
 The jumpstart value stored for this record.
+
+<br>
 
 ### jumpend
 
 The jumpend value stored for this record.
 
+<br>
+
 ### petattack
 
 The petattack value stored for this record.
+
+<br>
 
 ### petorder
 
 The petorder value stored for this record.
 
+<br>
+
 ### petdismiss
 
 The petdismiss value stored for this record.
+
+<br>
 
 ### birth
 
 The birth value stored for this record.
 
+<br>
+
 ### spellcast
 
 The spellcast value stored for this record.
+
+<br>
 
 ### submerge
 
 The submerge value stored for this record.
 
+<br>
+
 ### submerged
 
 The submerged value stored for this record.
 
+<br>
+
 ### transform
 
 The transform value stored for this record.
+
+<br>
 
 ### transformanimated
 

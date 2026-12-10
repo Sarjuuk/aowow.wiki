@@ -29,45 +29,67 @@
 
 Identifier for the map object transport waypoint path.
 
+<br>
+
 ### point
 
 The waypoint's order within its path.
+
+<br>
 
 ### areaId
 
 The area identifier for this record. References [zones.id](db-zones#id).
 
+<br>
+
 ### areaX
 
 The X coordinate within the area.
+
+<br>
 
 ### areaY
 
 The Y coordinate within the area.
 
+<br>
+
 ### floor
 
 The floor value stored for this record.
+
+<br>
 
 ### mapId
 
 The map identifier for the waypoint's world position.
 
+<br>
+
 ### mapX
 
 The X coordinate in map space.
+
+<br>
 
 ### mapY
 
 The Y coordinate in map space.
 
+<br>
+
 ### wait
 
 Wait time at the waypoint.
 
+<br>
+
 ### arrivalEventId
 
 Event identifier triggered when the transport arrives at the waypoint.
+
+<br>
 
 ### departureEventId
 

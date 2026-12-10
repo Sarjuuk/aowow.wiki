@@ -21,13 +21,19 @@
 
 Sound file ID; negative IDs indicate that the client file was not found.
 
+<br>
+
 ### file
 
 Client sound file name.
 
+<br>
+
 ### path
 
 Path to the sound file in the client data.
+
+<br>
 
 ### type
 

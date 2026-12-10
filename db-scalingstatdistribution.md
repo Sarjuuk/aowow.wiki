@@ -43,13 +43,19 @@
 
 The record identifier for this scalingstatdistribution record.
 
+<br>
+
 ### statMod[1-10]
 
 These fields store the indexed stat mod values for indices 1 through 10.
 
+<br>
+
 ### modifier[1-10]
 
 These fields store the indexed modifier values for indices 1 through 10.
+
+<br>
 
 ### maxLevel
 

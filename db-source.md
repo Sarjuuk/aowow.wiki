@@ -47,25 +47,37 @@
 
 The entity type or category for this record.
 
+<br>
+
 ### typeId
 
 The identifier of the entity selected by type for this record.
+
+<br>
 
 ### moreType
 
 The more type value stored for this record.
 
+<br>
+
 ### moreTypeId
 
 Identifier for the associated more type record.
+
+<br>
 
 ### moreZoneId
 
 Identifier for the associated more zone record. References [zones.id](db-zones#id).
 
+<br>
+
 ### moreMask
 
 Bit flags controlling more; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### src[1-24]
 

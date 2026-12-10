@@ -30,29 +30,43 @@
 
 iirc negative Ids cant be deleted
 
+<br>
+
 ### page
 
 The page value stored for this record.
+
+<br>
 
 ### name
 
 The name for this record.
 
+<br>
+
 ### groupMask
 
 Bit flags controlling group; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### style
 
 The style value stored for this record.
 
+<br>
+
 ### mode
 
 0:pageTop; 1:contentTop
 
+<br>
+
 ### status
 
 0:disabled; 1:enabled; 2:deleted
+
+<br>
 
 ### text_locN
 

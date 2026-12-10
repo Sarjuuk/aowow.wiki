@@ -37,13 +37,19 @@
 
 The record identifier for this itemrandomproppoints record.
 
+<br>
+
 ### epic[1-5]
 
 These fields store the indexed epic values for indices 1 through 5.
 
+<br>
+
 ### rare[1-5]
 
 These fields store the indexed rare values for indices 1 through 5.
+
+<br>
 
 ### uncommon[1-5]
 

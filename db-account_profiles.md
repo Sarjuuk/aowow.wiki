@@ -16,9 +16,13 @@
 
 The account identifier for this record. References [account.id](db-account#id).
 
+<br>
+
 ### profileId
 
 The character profile identifier for this record. References [profiler_profiles.id](db-profiler_profiles#id).
+
+<br>
 
 ### extraFlags
 

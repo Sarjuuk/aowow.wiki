@@ -27,38 +27,56 @@
 
 The zone identifier for the instance entrance. References [zones.id](db-zones#id).
 
+<br>
+
 ### typeId
 
 Identifier of the zone record in [zones.id](db-zones#id).
 Generated from the spawn `guid`.
 
+<br>
+
 ### flags
 
 Bit flags identifying special spawn sources.
+
+<br>
 
 ### areaId
 
 The area identifier for this record. References [zones.id](db-zones#id).
 
+<br>
+
 ### floor
 
 The floor value stored for this record.
+
+<br>
 
 ### areaX
 
 The X coordinate within the area.
 
+<br>
+
 ### areaY
 
 The Y coordinate within the area.
+
+<br>
 
 ### mapId
 
 The map identifier for the spawn's world position.
 
+<br>
+
 ### mapX
 
 The X coordinate in map space.
+
+<br>
 
 ### mapY
 

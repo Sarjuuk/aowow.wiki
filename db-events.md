@@ -26,33 +26,49 @@
 
 The row identifier for this record.
 
+<br>
+
 ### holidayId
 
 The holiday identifier for this record. References [holidays.id](db-holidays#id).
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### startTime
 
 The start time value stored for this record.
+
+<br>
 
 ### endTime
 
 The end time value stored for this record.
 
+<br>
+
 ### occurence
 
 The occurence value stored for this record.
+
+<br>
 
 ### length
 
 The length value stored for this record.
 
+<br>
+
 ### requires
 
 The requires value stored for this record.
+
+<br>
 
 ### description
 

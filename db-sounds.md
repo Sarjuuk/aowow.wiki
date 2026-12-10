@@ -32,21 +32,31 @@
 
 The row identifier for this record.
 
+<br>
+
 ### cat
 
 The cat value stored for this record.
+
+<br>
 
 ### name
 
 The name for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### soundFile[1-10]
 
 These fields store the indexed sound file values for indices 1 through 10.
+
+<br>
 
 ### flags
 

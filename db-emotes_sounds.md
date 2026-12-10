@@ -21,13 +21,19 @@
 
 Identifier for the associated emote record. References [emotes.id](db-emotes#id).
 
+<br>
+
 ### raceId
 
 The race identifier for this record. References [races.id](db-races#id).
 
+<br>
+
 ### gender
 
 The gender value for this record.
+
+<br>
 
 ### soundId
 

@@ -23,21 +23,31 @@
 
 The normal10 value stored for this record.
 
+<br>
+
 ### normal25
 
 The normal25 value stored for this record.
+
+<br>
 
 ### heroic10
 
 The heroic10 value stored for this record.
 
+<br>
+
 ### heroic25
 
 The heroic25 value stored for this record.
 
+<br>
+
 ### mapType
 
 The map type value stored for this record.
+
+<br>
 
 ### comment
 

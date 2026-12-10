@@ -20,25 +20,37 @@
 
 The row identifier for this record.
 
+<br>
+
 ### owner
 
 The owner value stored for this record. References [profiler_profiles.id](db-profiler_profiles#id).
+
+<br>
 
 ### name
 
 The name for this record.
 
+<br>
+
 ### family
 
 The family value stored for this record.
+
+<br>
 
 ### npc
 
 The npc value stored for this record. References [creature.id](db-creature#id).
 
+<br>
+
 ### displayId
 
 Identifier for the associated display record.
+
+<br>
 
 ### talents
 

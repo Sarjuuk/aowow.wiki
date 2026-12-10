@@ -19,21 +19,31 @@
 
 The owning account identifier for this record. References [account.id](db-account#id).
 
+<br>
+
 ### action
 
 e.g. upvote a comment
+
+<br>
 
 ### amount
 
 The amount for this record.
 
+<br>
+
 ### sourceA
 
 e.g. upvoting user
 
+<br>
+
 ### sourceB
 
 e.g. upvoted commentId
+
+<br>
 
 ### date
 

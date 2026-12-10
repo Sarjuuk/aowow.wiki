@@ -33,61 +33,91 @@
 
 The game object spawn guid. Negative values identify virtual spawns that are not spawned by default.
 
+<br>
+
 ### typeId
 
 Identifier of the game object record in [objects.id](db-objects#id).
+
+<br>
 
 ### flags
 
 Bit flags identifying special spawn sources, including Smart AI summons.
 
+<br>
+
 ### areaId
 
 The area identifier for this record. References [zones.id](db-zones#id).
+
+<br>
 
 ### floor
 
 The floor value stored for this record.
 
+<br>
+
 ### areaX
 
 The X coordinate within the area.
+
+<br>
 
 ### areaY
 
 The Y coordinate within the area.
 
+<br>
+
 ### mapId
 
 The map identifier for the spawn's world position.
+
+<br>
 
 ### mapX
 
 The X coordinate in map space.
 
+<br>
+
 ### mapY
 
 The Y coordinate in map space.
+
+<br>
 
 ### respawn
 
 Respawn time in seconds.
 
+<br>
+
 ### spawnMask
 
 Bit flags controlling spawn; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### phaseMask
 
 Bit flags controlling phase; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### pathId
 
 Identifier for the associated transport waypoint path, if any.
 
+<br>
+
 ### ScriptName
 
 The script name value stored for this record.
+
+<br>
 
 ### StringId
 

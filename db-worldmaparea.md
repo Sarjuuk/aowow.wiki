@@ -30,33 +30,49 @@
 
 The record identifier for this worldmaparea record.
 
+<br>
+
 ### mapId
 
 The map identifier for this worldmaparea record.
+
+<br>
 
 ### areaId
 
 The area identifier for this worldmaparea record. References [zones.id](db-zones#id).
 
+<br>
+
 ### nameINT
 
 The source DBC's name int value for this worldmaparea record.
+
+<br>
 
 ### left
 
 The source DBC's left value for this worldmaparea record.
 
+<br>
+
 ### right
 
 The source DBC's right value for this worldmaparea record.
+
+<br>
 
 ### top
 
 The source DBC's top value for this worldmaparea record.
 
+<br>
+
 ### bottom
 
 The source DBC's bottom value for this worldmaparea record.
+
+<br>
 
 ### defaultDungeonMapId
 

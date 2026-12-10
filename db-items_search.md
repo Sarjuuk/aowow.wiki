@@ -22,17 +22,25 @@
 
 The row identifier for this record.
 
+<br>
+
 ### locale
 
 The locale identifier for this record.
+
+<br>
 
 ### nName
 
 The n name value stored for this record.
 
+<br>
+
 ### nDescription
 
 The n description value stored for this record.
+
+<br>
 
 ### nEffects
 

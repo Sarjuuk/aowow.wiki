@@ -17,13 +17,19 @@
 
 The date or timestamp for this record.
 
+<br>
+
 ### part
 
 The part value stored for this record.
 
+<br>
+
 ### sql
 
 The sql value stored for this record.
+
+<br>
 
 ### build
 

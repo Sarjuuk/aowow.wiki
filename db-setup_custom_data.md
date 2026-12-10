@@ -22,17 +22,25 @@
 
 The command value stored for this record.
 
+<br>
+
 ### entry
 
 typeId
+
+<br>
 
 ### field
 
 The field value stored for this record.
 
+<br>
+
 ### value
 
 The stored value for this record.
+
+<br>
 
 ### comment
 

@@ -27,17 +27,25 @@
 
 Identifier for the associated feature record.
 
+<br>
+
 ### left
 
 The left value stored for this record.
+
+<br>
 
 ### width
 
 The width value stored for this record.
 
+<br>
+
 ### url
 
 The URL for this record.
+
+<br>
 
 ### title_locN
 

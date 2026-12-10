@@ -24,29 +24,43 @@
 
 The row identifier for this record.
 
+<br>
+
 ### slot
 
 The slot number for this record.
+
+<br>
 
 ### item
 
 The item identifier for this record. References [items.id](db-items#id).
 
+<br>
+
 ### subItem
 
 The sub item value stored for this record.
+
+<br>
 
 ### permEnchant
 
 The perm enchant value stored for this record.
 
+<br>
+
 ### tempEnchant
 
 The temp enchant value stored for this record.
 
+<br>
+
 ### extraSocket
 
 not used .. the appropriate gem slot is set to -1 instead
+
+<br>
 
 ### gem[1-4]
 

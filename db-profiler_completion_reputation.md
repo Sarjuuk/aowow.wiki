@@ -17,13 +17,19 @@
 
 The row identifier for this record.
 
+<br>
+
 ### factionId
 
 Identifier for the associated faction record. References [factions.id](db-factions#id).
 
+<br>
+
 ### standing
 
 The standing value stored for this record.
+
+<br>
 
 ### exalted
 

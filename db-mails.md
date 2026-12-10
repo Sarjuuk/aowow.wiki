@@ -32,11 +32,17 @@
 
 The row identifier for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### subject_locN
+<br>
+
 ### text_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -49,6 +55,8 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 4 | `zhCN` |
 | 6 | `esES` |
 | 8 | `ruRU` |
+
+<br>
 
 ### attachment
 

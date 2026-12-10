@@ -21,13 +21,19 @@
 
 The entity type or category for this record.
 
+<br>
+
 ### typeId
 
 The identifier of the entity selected by type for this record.
 
+<br>
+
 ### groups
 
 see exclude group defines
+
+<br>
 
 ### comment
 

@@ -22,17 +22,25 @@
 
 The row identifier for this record.
 
+<br>
+
 ### locale
 
 The locale identifier for this record.
+
+<br>
 
 ### nName
 
 The n name value stored for this record.
 
+<br>
+
 ### nObjectives
 
 The n objectives value stored for this record.
+
+<br>
 
 ### nDetails
 

@@ -32,49 +32,73 @@
 
 The row identifier for this record.
 
+<br>
+
 ### type
 
 The entity type of the linked content; `typeId` is its record ID.
+
+<br>
 
 ### typeId
 
 ID of the linked content record.
 
+<br>
+
 ### userIdOwner
 
 Account that submitted the video. References [account.id](db-account#id).
+
+<br>
 
 ### date
 
 Unix timestamp when the video was submitted.
 
+<br>
+
 ### videoId
 
 YouTube video ID.
+
+<br>
 
 ### pos
 
 Display order among videos linked to the same content.
 
+<br>
+
 ### url
 
 Preview thumbnail URL.
+
+<br>
 
 ### width
 
 Embedded player width in pixels.
 
+<br>
+
 ### height
 
 Embedded player height in pixels.
+
+<br>
 
 ### name
 
 The name for this record.
 
+<br>
+
 ### caption
 
 The caption value stored for this record.
+
+<br>
 
 ### status
 
@@ -86,9 +110,13 @@ Moderation flags (CC_FLAG_* defines); combine the listed bits as needed:
 | `0x2` | Deleted |
 | `0x8` | Approved |
 
+<br>
+
 ### userIdApprove
 
 Account that approved the video. References [account.id](db-account#id).
+
+<br>
 
 ### userIdeDelete
 

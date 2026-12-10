@@ -25,13 +25,19 @@
 
 The record identifier for this spellduration record.
 
+<br>
+
 ### duration
 
 The duration for this spellduration record.
 
+<br>
+
 ### durationPerLevel
 
 The source DBC's duration per level value for this spellduration record.
+
+<br>
 
 ### maxDuration
 

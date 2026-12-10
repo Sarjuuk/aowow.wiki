@@ -35,27 +35,41 @@
 
 The row identifier for this record.
 
+<br>
+
 ### category
 
 The category identifier for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### iconId
 
 The icon identifier for this record. References [icons.id](db-icons#id).
+
+<br>
 
 ### itemId
 
 The item identifier for this record. References [items.id](db-items#id).
 
+<br>
+
 ### cap
 
 The cap value stored for this record.
 
+<br>
+
 ### name_locN
+<br>
+
 ### description_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:

@@ -30,6 +30,8 @@
 
 The record identifier for this totemcategory record.
 
+<br>
+
 ### name_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -43,9 +45,13 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### category
 
 The category identifier for this totemcategory record.
+
+<br>
 
 ### categoryMask
 

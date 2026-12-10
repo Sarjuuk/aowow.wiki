@@ -39,39 +39,59 @@
 
 The row identifier for this record.
 
+<br>
+
 ### category
 
 The category identifier for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### gender
 
 The gender value for this record.
+
+<br>
 
 ### side
 
 The side value stored for this record.
 
+<br>
+
 ### expansion
 
 The expansion value stored for this record.
+
+<br>
 
 ### src12Ext
 
 The src12 ext value stored for this record.
 
+<br>
+
 ### eventId
 
 Identifier for the associated event record.
+
+<br>
 
 ### bitIdx
 
 The bit idx value stored for this record.
 
+<br>
+
 ### male_locN
+<br>
+
 ### female_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:

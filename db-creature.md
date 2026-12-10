@@ -105,39 +105,59 @@
 
 The row identifier for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
+
+<br>
 
 ### difficultyEntry[1-3]
 
 These fields store the indexed difficulty entry values for indices 1 through 3.
 
+<br>
+
 ### KillCredit[1-2]
 
 These fields store the indexed kill credit values for indices 1 through 2.
+
+<br>
 
 ### displayId[1-4]
 
 These fields store the indexed display id values for indices 1 through 4.
 
+<br>
+
 ### textureString
 
 The texture string value stored for this record.
+
+<br>
 
 ### modelId
 
 Identifier for the associated model record.
 
+<br>
+
 ### humanoid
 
 The humanoid value stored for this record.
+
+<br>
 
 ### iconString
 
 first texture of first model for search (up to 11 other skins omitted..)
 
+<br>
+
 ### name_locN
+<br>
+
 ### subname_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -151,197 +171,295 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### minLevel
 
 The minimum level allowed for this record.
+
+<br>
 
 ### maxLevel
 
 The maximum level allowed for this record.
 
+<br>
+
 ### exp
 
 The exp value stored for this record.
+
+<br>
 
 ### faction
 
 The faction identifier for this record.
 
+<br>
+
 ### npcflag
 
 Bit flags controlling npc; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### rank
 
 The rank or ordering value for this record.
 
+<br>
+
 ### dmgSchool
 
 The dmg school value stored for this record.
+
+<br>
 
 ### dmgMultiplier
 
 The dmg multiplier value stored for this record.
 
+<br>
+
 ### atkSpeed
 
 The atk speed value stored for this record.
+
+<br>
 
 ### rngAtkSpeed
 
 The rng atk speed value stored for this record.
 
+<br>
+
 ### mleVariance
 
 The mle variance value stored for this record.
+
+<br>
 
 ### rngVariance
 
 The rng variance value stored for this record.
 
+<br>
+
 ### unitClass
 
 The unit class value stored for this record.
+
+<br>
 
 ### unitFlags
 
 Bit flags controlling unit; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### unitFlags2
 
 Bit flags controlling unit 2; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### dynamicFlags
 
 Bit flags controlling dynamic; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### pvpFlags
 
 Bit flags controlling pvp; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### family
 
 The family value stored for this record.
 
+<br>
+
 ### trainerType
 
 The trainer type value stored for this record.
+
+<br>
 
 ### trainerRequirement
 
 The trainer requirement value stored for this record.
 
+<br>
+
 ### dmgMin
 
 The dmg min value stored for this record.
+
+<br>
 
 ### dmgMax
 
 The dmg max value stored for this record.
 
+<br>
+
 ### mleAtkPwrMin
 
 The mle atk pwr min value stored for this record.
+
+<br>
 
 ### mleAtkPwrMax
 
 The mle atk pwr max value stored for this record.
 
+<br>
+
 ### rngAtkPwrMin
 
 The rng atk pwr min value stored for this record.
+
+<br>
 
 ### rngAtkPwrMax
 
 The rng atk pwr max value stored for this record.
 
+<br>
+
 ### type
 
 The entity type or category for this record.
+
+<br>
 
 ### typeFlags
 
 Bit flags controlling type; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### lootId
 
 Identifier for the associated loot record.
+
+<br>
 
 ### pickpocketLootId
 
 Identifier for the associated pickpocket loot record.
 
+<br>
+
 ### skinLootId
 
 Identifier for the associated skin loot record.
+
+<br>
 
 ### spell[1-8]
 
 These fields store the indexed spell values for indices 1 through 8.
 
+<br>
+
 ### petSpellDataId
 
 Identifier for the associated pet spell data record.
+
+<br>
 
 ### vehicleId
 
 Identifier for the associated vehicle record.
 
+<br>
+
 ### minGold
 
 The minimum gold allowed for this record.
+
+<br>
 
 ### maxGold
 
 The maximum gold allowed for this record.
 
+<br>
+
 ### healthMin
 
 The health min value stored for this record.
+
+<br>
 
 ### healthMax
 
 The health max value stored for this record.
 
+<br>
+
 ### manaMin
 
 The mana min value stored for this record.
+
+<br>
 
 ### manaMax
 
 The mana max value stored for this record.
 
+<br>
+
 ### armorMin
 
 The armor min value stored for this record.
+
+<br>
 
 ### armorMax
 
 The armor max value stored for this record.
 
+<br>
+
 ### resistance[1-6]
 
 These fields store the indexed resistance values for indices 1 through 6.
+
+<br>
 
 ### racialLeader
 
 The racial leader value stored for this record.
 
+<br>
+
 ### mechanicImmuneMask
 
 Bit flags controlling mechanic immune; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### schoolImmuneMask
 
 Bit flags controlling school immune; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### flagsExtra
 
 Bit flags controlling extra; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### ScriptOrAI
 
 The script or ai value stored for this record.
+
+<br>
 
 ### StringId
 

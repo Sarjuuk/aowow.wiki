@@ -46,57 +46,85 @@
 
 The row identifier for this record.
 
+<br>
+
 ### repIdx
 
 The rep idx value stored for this record.
+
+<br>
 
 ### baseRepRaceMask[1-4]
 
 Bit flags controlling base rep race; interpretation depends on the consuming game-data field. This meaning applies to indices 1 through 4.
 
+<br>
+
 ### baseRepClassMask[1-4]
 
 Bit flags controlling base rep class; interpretation depends on the consuming game-data field. This meaning applies to indices 1 through 4.
+
+<br>
 
 ### baseRepValue[1-4]
 
 These fields store the indexed base rep value values for indices 1 through 4.
 
+<br>
+
 ### side
 
 The side value stored for this record.
+
+<br>
 
 ### expansion
 
 The expansion value stored for this record.
 
+<br>
+
 ### qmNpcIds
 
 space separated References [creature.id](db-creature#id).
+
+<br>
 
 ### templateIds
 
 space separated
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
+
+<br>
 
 ### parentFactionId
 
 Identifier for the associated parent faction record. References [factions.id](db-factions#id).
 
+<br>
+
 ### spilloverRateIn
 
 The spillover rate in value stored for this record.
+
+<br>
 
 ### spilloverRateOut
 
 The spillover rate out value stored for this record.
 
+<br>
+
 ### spilloverMaxRank
 
 The spillover max rank value stored for this record.
+
+<br>
 
 ### name_locN
 

@@ -32,73 +32,109 @@
 
 The row identifier for this record.
 
+<br>
+
 ### realm
 
 The realm value stored for this record.
+
+<br>
 
 ### realmGUID
 
 The realm guid value stored for this record.
 
+<br>
+
 ### name
 
 The name for this record.
+
+<br>
 
 ### nameUrl
 
 The name url value stored for this record.
 
+<br>
+
 ### type
 
 The entity type or category for this record.
+
+<br>
 
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### stub
 
 arena team stub needs resync
+
+<br>
 
 ### rating
 
 The rating value stored for this record.
 
+<br>
+
 ### seasonGames
 
 The season games value stored for this record.
+
+<br>
 
 ### seasonWins
 
 The season wins value stored for this record.
 
+<br>
+
 ### weekGames
 
 The week games value stored for this record.
+
+<br>
 
 ### weekWins
 
 The week wins value stored for this record.
 
+<br>
+
 ### rank
 
 The rank or ordering value for this record.
+
+<br>
 
 ### backgroundColor
 
 The background color value stored for this record.
 
+<br>
+
 ### emblemStyle
 
 The emblem style value stored for this record.
+
+<br>
 
 ### emblemColor
 
 The emblem color value stored for this record.
 
+<br>
+
 ### borderStyle
 
 The border style value stored for this record.
+
+<br>
 
 ### borderColor
 

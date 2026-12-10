@@ -22,17 +22,25 @@
 
 Identifier for the associated npc record. References [creature.id](db-creature#id).
 
+<br>
+
 ### objectId
 
 The game-object identifier for this record. References [objects.id](db-objects#id).
+
+<br>
 
 ### difficulty
 
 The difficulty value stored for this record.
 
+<br>
+
 ### priority
 
 1: use this npc from group encounter (others 0)
+
+<br>
 
 ### encounterId
 

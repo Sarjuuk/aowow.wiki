@@ -28,33 +28,49 @@
 
 The row identifier for this record.
 
+<br>
+
 ### type
 
 The entity type of the linked content; `typeId` is its record ID.
+
+<br>
 
 ### typeId
 
 ID of the linked content record.
 
+<br>
+
 ### userIdOwner
 
 Account that submitted the screenshot. References [account.id](db-account#id).
+
+<br>
 
 ### date
 
 Unix timestamp when the screenshot was submitted.
 
+<br>
+
 ### width
 
 Image width in pixels.
+
+<br>
 
 ### height
 
 Image height in pixels.
 
+<br>
+
 ### caption
 
 The caption value stored for this record.
+
+<br>
 
 ### status
 
@@ -66,9 +82,13 @@ Moderation flags (CC_FLAG_* define); combine the listed bits as needed:
 | `0x2` | Deleted |
 | `0x8` | Approved |
 
+<br>
+
 ### userIdApprove
 
 Account that approved the screenshot. References [account.id](db-account#id).
+
+<br>
 
 ### userIdDelete
 

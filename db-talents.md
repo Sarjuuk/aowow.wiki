@@ -25,29 +25,43 @@
 
 The row identifier for this record.
 
+<br>
+
 ### class
 
 The class identifier for this record. References [classes.id](db-classes#id).
+
+<br>
 
 ### petTypeMask
 
 Bit flags controlling pet type; interpretation depends on the consuming game-data field.
 
+<br>
+
 ### tab
 
 The tab value stored for this record.
+
+<br>
 
 ### row
 
 The row value stored for this record.
 
+<br>
+
 ### col
 
 The col value stored for this record.
 
+<br>
+
 ### spell
 
 The spell identifier for this record. References [spell.id](db-spell#id).
+
+<br>
 
 ### rank
 

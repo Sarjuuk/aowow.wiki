@@ -34,29 +34,43 @@
 
 Taxi node ID from `TaxiNodes.dbc`.
 
+<br>
+
 ### mapId
 
 The map identifier for this record.
+
+<br>
 
 ### mapX
 
 X coordinate on the map.
 
+<br>
+
 ### mapY
 
 Y coordinate on the map.
+
+<br>
 
 ### areaId
 
 The area identifier for this record. References [zones.id](db-zones#id).
 
+<br>
+
 ### areaX
 
 X coordinate within the area.
 
+<br>
+
 ### areaY
 
 Y coordinate within the area.
+
+<br>
 
 ### type
 
@@ -67,9 +81,13 @@ Entity type for the flight master referenced by `typeId`:
 | `NPC` | A creature |
 | `GOBJECT` | A game object |
 
+<br>
+
 ### typeId
 
 ID of the flight-master creature or game object selected by `type`.
+
+<br>
 
 ### reactA
 
@@ -81,6 +99,8 @@ Flight master's reaction toward Alliance characters:
 | 0 | Neutral |
 | 1 | Friendly |
 
+<br>
+
 ### reactH
 
 Flight master's reaction toward Horde characters:
@@ -90,6 +110,8 @@ Flight master's reaction toward Horde characters:
 | -1 | Hostile |
 | 0 | Neutral |
 | 1 | Friendly |
+
+<br>
 
 ### name_locN
 

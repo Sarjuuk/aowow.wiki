@@ -27,6 +27,8 @@
 
 The record identifier for this itemvisuals record.
 
+<br>
+
 ### visualEffectId[1-5]
 
 These fields store the indexed visual effect id values for indices 1 through 5.

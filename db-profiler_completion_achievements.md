@@ -16,9 +16,13 @@
 
 The row identifier for this record.
 
+<br>
+
 ### achievementId
 
 Identifier for the associated achievement record. References [achievement.id](db-achievement#id).
+
+<br>
 
 ### date
 

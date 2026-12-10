@@ -26,13 +26,19 @@ Entity being rated:
 | `COMMENT` | A comment |
 | `GUIDE` | A guide |
 
+<br>
+
 ### entry
 
 ID of the comment or guide selected by `type`.
 
+<br>
+
 ### userId
 
 The owning account identifier for this record. References [account.id](db-account#id).
+
+<br>
 
 ### value
 

@@ -41,53 +41,79 @@
 
 The row identifier for this record.
 
+<br>
+
 ### extId
 
 external user id
+
+<br>
 
 ### login
 
 only used for login
 
+<br>
+
 ### passHash
 
 The pass hash value stored for this record.
+
+<br>
 
 ### username
 
 unique; used for for links and display
 
+<br>
+
 ### email
 
 unique; can be used for login if AUTH_SELF and can be NULL if not
+
+<br>
 
 ### joinDate
 
 unixtime
 
+<br>
+
 ### dailyVotes
 
 The daily votes value stored for this record.
+
+<br>
 
 ### consecutiveVisits
 
 The consecutive visits value stored for this record.
 
+<br>
+
 ### curIP
 
 The cur ip value stored for this record.
+
+<br>
 
 ### prevIP
 
 The prev ip value stored for this record.
 
+<br>
+
 ### curLogin
 
 unixtime
 
+<br>
+
 ### prevLogin
 
 The prev login value stored for this record.
+
+<br>
 
 ### locale
 
@@ -102,13 +128,19 @@ Preferred account locale:
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### userGroups
 
 Bitmask of groups assigned to the account.
 
+<br>
+
 ### debug
 
 Whether IDs are shown in result lists.
+
+<br>
 
 ### avatar
 
@@ -120,29 +152,43 @@ Avatar source:
 | 1 | WoW icon in `wowicon` |
 | 2 | Uploaded avatar in [account_avatars](db-account_avatars) |
 
+<br>
+
 ### avatarborder
 
 Selected avatar border style (`0`-`4`).
+
+<br>
 
 ### wowicon
 
 Icon name used when `avatar` is `1`.
 
+<br>
+
 ### title
 
 user can obtain custom titles
+
+<br>
 
 ### description
 
 The description text for this record.
 
+<br>
+
 ### excludeGroups
 
 profiler - exclude bitmask
 
+<br>
+
 ### userPerms
 
 Whether the account has administrative permissions.
+
+<br>
 
 ### status
 
@@ -160,17 +206,25 @@ Account state:
 | 7 | Account deletion pending |
 | 99 | Deleted account stub |
 
+<br>
+
 ### statusTimer
 
 Unix timestamp when the current temporary status expires; `0` when no timer is active.
+
+<br>
 
 ### token
 
 identification key for changes to account
 
+<br>
+
 ### updateValue
 
 temp store for new passHash / email
+
+<br>
 
 ### renameCooldown
 

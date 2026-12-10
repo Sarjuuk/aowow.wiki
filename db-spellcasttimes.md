@@ -25,13 +25,19 @@
 
 The record identifier for this spellcasttimes record.
 
+<br>
+
 ### castTime
 
 The source DBC's cast time value for this spellcasttimes record.
 
+<br>
+
 ### castTimePerLevel
 
 The source DBC's cast time per level value for this spellcasttimes record.
+
+<br>
 
 ### minCastTime
 

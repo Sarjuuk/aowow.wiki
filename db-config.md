@@ -19,21 +19,31 @@
 
 The key value stored for this record.
 
+<br>
+
 ### value
 
 The stored value for this record.
+
+<br>
 
 ### default
 
 The default value for this record.
 
+<br>
+
 ### cat
 
 The cat value stored for this record.
 
+<br>
+
 ### flags
 
 The bit flags for this record.
+
+<br>
 
 ### comment
 

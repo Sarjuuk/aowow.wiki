@@ -22,17 +22,25 @@
 
 The entity type or category for this record.
 
+<br>
+
 ### typeGuid
 
 The type guid value stored for this record.
+
+<br>
 
 ### areaId
 
 The area identifier for this record. References [zones.id](db-zones#id).
 
+<br>
+
 ### floor
 
 The floor value stored for this record.
+
+<br>
 
 ### revision
 

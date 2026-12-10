@@ -20,9 +20,13 @@
 
 The row identifier for this record.
 
+<br>
+
 ### locales
 
 The locales value stored for this record.
+
+<br>
 
 ### command
 

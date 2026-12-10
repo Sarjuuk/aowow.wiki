@@ -32,13 +32,19 @@
 
 The row identifier for this record.
 
+<br>
+
 ### userId
 
 The owning account identifier for this record. References [account.id](db-account#id).
 
+<br>
+
 ### assigned
 
 Account ID of the staff member assigned to the report; `0` means unassigned.
+
+<br>
 
 ### status
 
@@ -50,9 +56,13 @@ Report handling state:
 | 1 | Solved |
 | 2 | Rejected |
 
+<br>
+
 ### createDate
 
 Unix timestamp when the report was created.
+
+<br>
 
 ### mode
 
@@ -68,37 +78,55 @@ Kind of content being reported:
 | 5 | Video |
 | 6 | Guide |
 
+<br>
+
 ### reason
 
 Reason code; the available reasons depend on `mode`.
+
+<br>
 
 ### subject
 
 ID of the reported content; interpretation depends on `mode`.
 
+<br>
+
 ### ip
 
 The IP address for this record.
+
+<br>
 
 ### description
 
 The description text for this record.
 
+<br>
+
 ### userAgent
 
 HTTP User-Agent string sent by the client.
+
+<br>
 
 ### appName
 
 Name of the application that submitted the report.
 
+<br>
+
 ### url
 
 The URL for this record.
 
+<br>
+
 ### relatedUrl
 
 The related url value stored for this record.
+
+<br>
 
 ### email
 

@@ -98,321 +98,481 @@
 
 The entity type or category for this record.
 
+<br>
+
 ### typeId
 
 The identifier of the entity selected by type for this record.
+
+<br>
 
 ### nsockets
 
 The nsockets value stored for this record.
 
+<br>
+
 ### dps
 
 The dps value stored for this record.
+
+<br>
 
 ### damagetype
 
 The damagetype value stored for this record.
 
+<br>
+
 ### dmgmin1
 
 The dmgmin1 value stored for this record.
+
+<br>
 
 ### dmgmax1
 
 The dmgmax1 value stored for this record.
 
+<br>
+
 ### speed
 
 The speed value for this record.
+
+<br>
 
 ### mledps
 
 The mledps value stored for this record.
 
+<br>
+
 ### mledmgmin
 
 The mledmgmin value stored for this record.
+
+<br>
 
 ### mledmgmax
 
 The mledmgmax value stored for this record.
 
+<br>
+
 ### mlespeed
 
 The mlespeed value stored for this record.
+
+<br>
 
 ### rgddps
 
 The rgddps value stored for this record.
 
+<br>
+
 ### rgddmgmin
 
 The rgddmgmin value stored for this record.
+
+<br>
 
 ### rgddmgmax
 
 The rgddmgmax value stored for this record.
 
+<br>
+
 ### rgdspeed
 
 The rgdspeed value stored for this record.
+
+<br>
 
 ### dmg
 
 The dmg value stored for this record.
 
+<br>
+
 ### mana
 
 The mana value for this record.
+
+<br>
 
 ### health
 
 The health value for this record.
 
+<br>
+
 ### agi
 
 The agi value stored for this record.
+
+<br>
 
 ### str
 
 The str value stored for this record.
 
+<br>
+
 ### int
 
 The int value stored for this record.
+
+<br>
 
 ### spi
 
 The spi value stored for this record.
 
+<br>
+
 ### sta
 
 The sta value stored for this record.
+
+<br>
 
 ### energy
 
 The energy value stored for this record.
 
+<br>
+
 ### rage
 
 The rage value stored for this record.
+
+<br>
 
 ### focus
 
 The focus value stored for this record.
 
+<br>
+
 ### runic
 
 The runic value stored for this record.
+
+<br>
 
 ### defrtng
 
 The defrtng value stored for this record.
 
+<br>
+
 ### dodgertng
 
 The dodgertng value stored for this record.
+
+<br>
 
 ### parryrtng
 
 The parryrtng value stored for this record.
 
+<br>
+
 ### blockrtng
 
 The blockrtng value stored for this record.
+
+<br>
 
 ### mlehitrtng
 
 The mlehitrtng value stored for this record.
 
+<br>
+
 ### rgdhitrtng
 
 The rgdhitrtng value stored for this record.
+
+<br>
 
 ### splhitrtng
 
 The splhitrtng value stored for this record.
 
+<br>
+
 ### mlecritstrkrtng
 
 The mlecritstrkrtng value stored for this record.
+
+<br>
 
 ### rgdcritstrkrtng
 
 The rgdcritstrkrtng value stored for this record.
 
+<br>
+
 ### splcritstrkrtng
 
 The splcritstrkrtng value stored for this record.
+
+<br>
 
 ### _mlehitrtng
 
 The  mlehitrtng value stored for this record.
 
+<br>
+
 ### _rgdhitrtng
 
 The  rgdhitrtng value stored for this record.
+
+<br>
 
 ### _splhitrtng
 
 The  splhitrtng value stored for this record.
 
+<br>
+
 ### _mlecritstrkrtng
 
 The  mlecritstrkrtng value stored for this record.
+
+<br>
 
 ### _rgdcritstrkrtng
 
 The  rgdcritstrkrtng value stored for this record.
 
+<br>
+
 ### _splcritstrkrtng
 
 The  splcritstrkrtng value stored for this record.
+
+<br>
 
 ### mlehastertng
 
 The mlehastertng value stored for this record.
 
+<br>
+
 ### rgdhastertng
 
 The rgdhastertng value stored for this record.
+
+<br>
 
 ### splhastertng
 
 The splhastertng value stored for this record.
 
+<br>
+
 ### hitrtng
 
 The hitrtng value stored for this record.
+
+<br>
 
 ### critstrkrtng
 
 The critstrkrtng value stored for this record.
 
+<br>
+
 ### _hitrtng
 
 The  hitrtng value stored for this record.
+
+<br>
 
 ### _critstrkrtng
 
 The  critstrkrtng value stored for this record.
 
+<br>
+
 ### resirtng
 
 The resirtng value stored for this record.
+
+<br>
 
 ### hastertng
 
 The hastertng value stored for this record.
 
+<br>
+
 ### exprtng
 
 The exprtng value stored for this record.
+
+<br>
 
 ### atkpwr
 
 The atkpwr value stored for this record.
 
+<br>
+
 ### mleatkpwr
 
 The mleatkpwr value stored for this record.
+
+<br>
 
 ### rgdatkpwr
 
 The rgdatkpwr value stored for this record.
 
+<br>
+
 ### feratkpwr
 
 The feratkpwr value stored for this record.
+
+<br>
 
 ### splheal
 
 The splheal value stored for this record.
 
+<br>
+
 ### spldmg
 
 The spldmg value stored for this record.
+
+<br>
 
 ### manargn
 
 The manargn value stored for this record.
 
+<br>
+
 ### armorpenrtng
 
 The armorpenrtng value stored for this record.
+
+<br>
 
 ### splpwr
 
 The splpwr value stored for this record.
 
+<br>
+
 ### healthrgn
 
 The healthrgn value stored for this record.
+
+<br>
 
 ### splpen
 
 The splpen value stored for this record.
 
+<br>
+
 ### block
 
 The block value stored for this record.
+
+<br>
 
 ### mastrtng
 
 The mastrtng value stored for this record.
 
+<br>
+
 ### armor
 
 The armor value stored for this record.
+
+<br>
 
 ### armorbonus
 
 The armorbonus value stored for this record.
 
+<br>
+
 ### firres
 
 The firres value stored for this record.
+
+<br>
 
 ### frores
 
 The frores value stored for this record.
 
+<br>
+
 ### holres
 
 The holres value stored for this record.
+
+<br>
 
 ### shares
 
 The shares value stored for this record.
 
+<br>
+
 ### natres
 
 The natres value stored for this record.
+
+<br>
 
 ### arcres
 
 The arcres value stored for this record.
 
+<br>
+
 ### firsplpwr
 
 The firsplpwr value stored for this record.
+
+<br>
 
 ### frosplpwr
 
 The frosplpwr value stored for this record.
 
+<br>
+
 ### holsplpwr
 
 The holsplpwr value stored for this record.
+
+<br>
 
 ### shasplpwr
 
 The shasplpwr value stored for this record.
 
+<br>
+
 ### natsplpwr
 
 The natsplpwr value stored for this record.
+
+<br>
 
 ### arcsplpwr
 

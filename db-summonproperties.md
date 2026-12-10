@@ -24,9 +24,13 @@
 
 The record identifier for this summonproperties record.
 
+<br>
+
 ### control
 
 The source DBC's control value for this summonproperties record.
+
+<br>
 
 ### slot
 

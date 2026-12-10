@@ -35,6 +35,8 @@
 
 The row identifier for this record.
 
+<br>
+
 ### name_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -48,13 +50,19 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### nameINT
 
 The name int value stored for this record.
 
+<br>
+
 ### `enchantId[1-5]`
 
 These fields store the indexed enchant id values for indices 1 through 5.
+
+<br>
 
 ### `allocationPct[1-5]`
 

@@ -24,25 +24,37 @@
 
 The entity type or category for this record.
 
+<br>
+
 ### typeId
 
 The identifier of the entity selected by type for this record.
+
+<br>
 
 ### locale
 
 The locale identifier for this record.
 
+<br>
+
 ### url
 
 The URL for this record.
+
+<br>
 
 ### rev
 
 The rev value stored for this record.
 
+<br>
+
 ### editAccess
 
 The edit access value stored for this record.
+
+<br>
 
 ### article
 

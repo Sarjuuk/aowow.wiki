@@ -19,6 +19,8 @@
 
 The sound identifier for this record. References [sounds.id](db-sounds#id).
 
+<br>
+
 ### subClassMask
 
 Bit flags controlling sub class; interpretation depends on the consuming game-data field.

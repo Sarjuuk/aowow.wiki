@@ -25,29 +25,43 @@
 
 The row identifier for this record.
 
+<br>
+
 ### ambienceDay
 
 The ambience day value stored for this record.
+
+<br>
 
 ### ambienceNight
 
 The ambience night value stored for this record.
 
+<br>
+
 ### musicDay
 
 The music day value stored for this record.
+
+<br>
 
 ### musicNight
 
 The music night value stored for this record.
 
+<br>
+
 ### intro
 
 The intro value stored for this record.
 
+<br>
+
 ### worldStateId
 
 Identifier for the associated world state record.
+
+<br>
 
 ### worldStateValue
 

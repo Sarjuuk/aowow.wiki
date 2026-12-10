@@ -36,45 +36,67 @@
 
 The row identifier for this record.
 
+<br>
+
 ### classMask
 
 Bit flags controlling class; interpretation depends on the consuming game-data field.
+
+<br>
 
 ### flags
 
 The bit flags for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
+
+<br>
 
 ### factionId
 
 Identifier for the associated faction record. References [factions.id](db-factions#id).
 
+<br>
+
 ### startAreaId
 
 Identifier for the associated start area record. References [zones.id](db-zones#id).
+
+<br>
 
 ### leader
 
 The leader value stored for this record.
 
+<br>
+
 ### baseLanguage
 
 The base language value stored for this record.
+
+<br>
 
 ### side
 
 The side value stored for this record.
 
+<br>
+
 ### fileString
 
 The file string value stored for this record.
 
+<br>
+
 ### iconId[0-1]
 
 Index-specific meanings: 0: male icon; 1: female icon.
+
+<br>
 
 ### name_locN
 
@@ -88,6 +110,8 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 4 | `zhCN` |
 | 6 | `esES` |
 | 8 | `ruRU` |
+
+<br>
 
 ### expansion
 

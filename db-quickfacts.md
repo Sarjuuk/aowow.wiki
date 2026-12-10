@@ -21,13 +21,19 @@
 
 The entity type or category for this record.
 
+<br>
+
 ### typeId
 
 The identifier of the entity selected by type for this record.
 
+<br>
+
 ### orderIdx
 
 <0: prepend to generic list; >0: append to generic list
+
+<br>
 
 ### row
 

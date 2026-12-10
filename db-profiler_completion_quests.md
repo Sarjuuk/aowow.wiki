@@ -15,6 +15,8 @@
 
 The row identifier for this record.
 
+<br>
+
 ### questId
 
 The quest identifier for this record. References [quests.id](db-quests#id).

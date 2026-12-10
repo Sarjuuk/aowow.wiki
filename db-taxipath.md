@@ -20,9 +20,13 @@
 
 The row identifier for this record.
 
+<br>
+
 ### startNodeId
 
 Identifier for the associated start node record.
+
+<br>
 
 ### endNodeId
 

@@ -15,6 +15,8 @@
 
 The row identifier for this record.
 
+<br>
+
 ### spellId
 
 The spell identifier for this record. References [spell.id](db-spell#id).

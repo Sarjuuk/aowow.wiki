@@ -21,13 +21,19 @@
 
 The row identifier for this record.
 
+<br>
+
 ### cuFlags
 
 see defines.php for flags
 
+<br>
+
 ### name
 
 The name for this record.
+
+<br>
 
 ### name_source
 

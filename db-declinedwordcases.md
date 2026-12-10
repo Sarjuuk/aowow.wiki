@@ -24,9 +24,13 @@
 
 Identifier for the associated word record.
 
+<br>
+
 ### caseIdx
 
 The case idx value stored for this record.
+
+<br>
 
 ### word
 

@@ -17,13 +17,19 @@
 
 The IP address for this record.
 
+<br>
+
 ### type
 
 0: onSignin; 1:onSignup
 
+<br>
+
 ### count
 
 nFails
+
+<br>
 
 ### unbanDate
 

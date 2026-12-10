@@ -23,21 +23,31 @@
 
 The row identifier for this record.
 
+<br>
+
 ### editorId
 
 Identifier for the associated editor record. References [account.id](db-account#id).
+
+<br>
 
 ### editDate
 
 The edit date value stored for this record.
 
+<br>
+
 ### active
 
 The active value stored for this record.
 
+<br>
+
 ### locale
 
 The locale identifier for this record.
+
+<br>
 
 ### title
 

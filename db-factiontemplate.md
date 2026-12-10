@@ -22,17 +22,25 @@
 
 The row identifier for this record.
 
+<br>
+
 ### factionId
 
 Identifier for the associated faction record. References [factions.id](db-factions#id).
+
+<br>
 
 ### flags
 
 The bit flags for this record.
 
+<br>
+
 ### A
 
 Aliance: -1 - hostile, 1 - friendly, 0 - neutral
+
+<br>
 
 ### H
 

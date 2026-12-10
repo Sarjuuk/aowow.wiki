@@ -30,6 +30,8 @@
 
 The record identifier for this itemlimitcategory record.
 
+<br>
+
 ### name_locN
 
 Fields store localized values for their corresponding base fields. The numeric suffix identifies the locale:
@@ -43,9 +45,13 @@ Fields store localized values for their corresponding base fields. The numeric s
 | 6 | `esES` |
 | 8 | `ruRU` |
 
+<br>
+
 ### count
 
 The source DBC's count value for this itemlimitcategory record.
+
+<br>
 
 ### isGem
 

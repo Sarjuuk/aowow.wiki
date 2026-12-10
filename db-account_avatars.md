@@ -24,21 +24,31 @@
 
 Unique avatar ID, also used in the generated image filename.
 
+<br>
+
 ### userId
 
 ID of the account that uploaded the avatar. References [account.id](db-account#id).
+
+<br>
 
 ### name
 
 Avatar's display name.
 
+<br>
+
 ### size
 
 Size of the generated avatar file, in bytes.
 
+<br>
+
 ### when
 
 Upload time as a Unix timestamp in seconds.
+
+<br>
 
 ### current
 
@@ -48,6 +58,8 @@ Whether the avatar is selected for the account:
 |---:|---|
 | 0 | Not selected |
 | 1 | Selected |
+
+<br>
 
 ### status
 

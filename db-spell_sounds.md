@@ -36,73 +36,109 @@
 
 SpellVisual.dbc/id
 
+<br>
+
 ### animation
 
 The animation value stored for this record.
+
+<br>
 
 ### ready
 
 The ready value stored for this record.
 
+<br>
+
 ### precast
 
 The precast value stored for this record.
+
+<br>
 
 ### cast
 
 The cast value stored for this record.
 
+<br>
+
 ### impact
 
 The impact value stored for this record.
+
+<br>
 
 ### state
 
 The state for this record.
 
+<br>
+
 ### statedone
 
 The statedone value stored for this record.
+
+<br>
 
 ### channel
 
 The channel value stored for this record.
 
+<br>
+
 ### casterimpact
 
 The casterimpact value stored for this record.
+
+<br>
 
 ### targetimpact
 
 The targetimpact value stored for this record.
 
+<br>
+
 ### castertargeting
 
 The castertargeting value stored for this record.
+
+<br>
 
 ### missiletargeting
 
 The missiletargeting value stored for this record.
 
+<br>
+
 ### instantarea
 
 The instantarea value stored for this record.
+
+<br>
 
 ### persistentarea
 
 The persistentarea value stored for this record.
 
+<br>
+
 ### casterstate
 
 The casterstate value stored for this record.
+
+<br>
 
 ### targetstate
 
 The targetstate value stored for this record.
 
+<br>
+
 ### missile
 
 not predicted by js
+
+<br>
 
 ### impactarea
 

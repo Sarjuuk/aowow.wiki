@@ -29,45 +29,67 @@
 
 Identifier of the associated creature waypoint path.
 
+<br>
+
 ### point
 
 The point value stored for this record.
+
+<br>
 
 ### areaId
 
 The area identifier for this record. References [zones.id](db-zones#id).
 
+<br>
+
 ### floor
 
 The floor value stored for this record.
+
+<br>
 
 ### areaX
 
 The X coordinate within the area.
 
+<br>
+
 ### areaY
 
 The Y coordinate within the area.
+
+<br>
 
 ### mapId
 
 The map identifier for the waypoint's world position.
 
+<br>
+
 ### mapX
 
 The X coordinate in map space.
+
+<br>
 
 ### mapY
 
 The Y coordinate in map space.
 
+<br>
+
 ### wait
 
 Wait time at the waypoint.
 
+<br>
+
 ### action
 
 Action identifier associated with the waypoint.
+
+<br>
 
 ### actionChance
 
