@@ -11,7 +11,7 @@
 | Field | Data type | Nullable | Default |
 |---|---|---:|---|
 | [`guid`](#guid) | `int(10) unsigned` | No | `—` |
-| [`typeId`](#typeid) | `int(11) GENERATED ALWAYS AS (guid) VIRTUAL` | No | `—` |
+| [`typeId`](#typeid) | ``int(11) GENERATED ALWAYS AS (`guid`) VIRTUAL`` | No | `—` |
 | [`flags`](#flags) | `int(10) unsigned` | No | `—` |
 | [`areaId`](#areaid) | `smallint(5) unsigned` | No | `—` |
 | [`areaX`](#areax) | `float unsigned` | No | `—` |
@@ -30,7 +30,7 @@ The zone identifier for the instance entrance. References [zones.id](db-zones#id
 ### typeId
 
 Identifier of the zone record in [zones.id](db-zones#id).
-Generated from the spawn guid.
+Generated from the spawn `guid`.
 
 ### flags
 

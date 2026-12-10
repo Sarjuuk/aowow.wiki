@@ -9,7 +9,7 @@
 | [`id`](#id) | `int(10) unsigned` | No | `—` |
 | [`factionId`](#factionid) | `smallint(5) unsigned` | No | `—` |
 | [`standing`](#standing) | `mediumint(9)` | Yes | `NULL` |
-| [`exalted`](#exalted) | `tinyint(1)` | Yes | `—` |
+| [`exalted`](#exalted) | ``tinyint(1) GENERATED ALWAYS AS (`standing` >= 42000) STORED`` | Yes | `—` |
 
 ## Description
 
@@ -26,7 +26,8 @@ Identifier for the associated faction record. References [factions.id](db-factio
 The standing value stored for this record.
 
 ### exalted
- > `GENERATED ALWAYS AS (standing >= 42000) STORED`
+
+Computed from `standing`; it is true when the standing is at least 42000 and `NULL` when the standing is `NULL`.
 
 ## Indexes
 

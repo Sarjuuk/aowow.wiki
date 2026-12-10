@@ -22,7 +22,7 @@
 | [`mapY`](#mapy) | `float` | No | `—` |
 | [`respawn`](#respawn) | `mediumint(9)` | No | `0` |
 | [`spawnMask`](#spawnmask) | `tinyint(3) unsigned` | No | `0` |
-| [`phaseMask`](#phasemask) | `smallint(5) unsigned` | No | `0` |
+| [`phaseMask`](#phasemask) | `int(10) unsigned` | No | `0` |
 | [`pathId`](#pathid) | `int(10) unsigned` | No | `0` |
 | [`ScriptName`](#scriptname) | `varchar(64)` | Yes | `NULL` |
 | [`StringId`](#stringid) | `varchar(64)` | Yes | `NULL` |
@@ -98,6 +98,7 @@ Identifier for the associated string record.
 - **PRIMARY KEY:** `guid`
 - **idx_type (KEY):** `typeId`
 - **idx_area (KEY):** `areaId`
+- **idx_map (KEY):** `mapId`
 
 ---
 

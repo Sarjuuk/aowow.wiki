@@ -6,8 +6,9 @@
 
 | Field | Data type | Nullable | Default |
 |---|---|---:|---|
-| [`date`](#date) | `int(10) unsigned` | Yes | `NULL` |
+| [`date`](#date) | `TIMESTAMP` | No | `CURRENT_TIMESTAMP` |
 | [`version`](#version) | `tinyint(3) unsigned` | No | `—` |
+| [`occurences`](#occurences) | `smallint` | No | `1` |
 | [`phpError`](#phperror) | `smallint(5) unsigned` | No | `—` |
 | [`file`](#file) | `varchar(150)` | No | `—` |
 | [`line`](#line) | `smallint(5) unsigned` | No | `—` |
@@ -20,11 +21,15 @@
 
 ### date
 
-The date or timestamp for this record.
+The timestamp when this error was last recorded. It is set on insert and updated when the row changes.
 
 ### version
 
 The version value stored for this record.
+
+### occurences
+
+The number of times this error has been recorded.
 
 ### phpError
 

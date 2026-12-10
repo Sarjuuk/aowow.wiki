@@ -448,7 +448,6 @@ Fields store localized values for their corresponding base fields. The numeric s
 ## Indexes
 
 - **PRIMARY KEY:** `id`
-- **nextQuestIdChain (KEY):** `nextQuestIdChain`
 - **idx_name0 (KEY):** `name_loc0`
 - **idx_name2 (KEY):** `name_loc2`
 - **idx_name3 (KEY):** `name_loc3`
@@ -492,6 +491,11 @@ Fields store localized values for their corresponding base fields. The numeric s
 - **idx_reqsourceitem2 (KEY):** `reqSourceItemId2`
 - **idx_reqsourceitem3 (KEY):** `reqSourceItemId3`
 - **idx_reqsourceitem4 (KEY):** `reqSourceItemId4`
+- **idx_breadcrumb (KEY):** `breadcrumbForQuestId`
+- **idx_nextQuest (KEY):** `nextQuestId`
+- **idx_prevQuest (KEY):** `prevQuestId`
+- **idx_exclusiveGroup (KEY):** `exclusiveGroup`
+- **idx_nextChain (KEY):** `nextQuestIdChain`
 
 ---
 

@@ -10,9 +10,9 @@
 | [`realmGUID`](#realmguid) | `int(10) unsigned` | No | `—` |
 | [`type`](#type) | `smallint(5) unsigned` | No | `—` |
 | [`typeId`](#typeid) | `int(10) unsigned` | No | `—` |
-| [`requestTime`](#requesttime) | `int(10) unsigned` | No | `—` |
 | [`status`](#status) | `tinyint(3) unsigned` | No | `—` |
 | [`errorCode`](#errorcode) | `tinyint(3) unsigned` | No | `0` |
+| [`lastUpdated`](#lastupdated) | `TIMESTAMP` | No | `CURRENT_TIMESTAMP` |
 
 ## Description
 
@@ -32,9 +32,9 @@ The entity type or category for this record.
 
 The identifier of the entity selected by type for this record.
 
-### requestTime
+### lastUpdated
 
-The request time value stored for this record.
+The timestamp when the record was last updated. It is set on insert and updated when the row changes.
 
 ### status
 
