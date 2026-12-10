@@ -2,3 +2,4 @@
 
 * [Database tables](database)
 * [Migrations](migrations)
+* [Troubleshooting](faq)

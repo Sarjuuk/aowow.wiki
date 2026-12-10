@@ -7,6 +7,7 @@
 
 - [Database tables](database)
 - [Migrations](migrations)
+- [Troubleshooting](faq)
 </details>
 <details>
 <summary>
@@ -43,3 +44,5 @@
 
 - [Spawn points rework](migrations#spawn-points-rework)
 </details>
+
+### [Troubleshooting](faq)
