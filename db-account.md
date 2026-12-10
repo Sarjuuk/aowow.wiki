@@ -91,27 +91,42 @@ The prev login value stored for this record.
 
 ### locale
 
-0,2,3,4,6,8
+Preferred account locale:
+
+| Locale ID | Locale code |
+|:-:|---|
+| 0 | `enUS` |
+| 2 | `frFR` |
+| 3 | `deDE` |
+| 4 | `zhCN` |
+| 6 | `esES` |
+| 8 | `ruRU` |
 
 ### userGroups
 
-bitmask
+Bitmask of groups assigned to the account.
 
 ### debug
 
-show ids in lists user option
+Whether IDs are shown in result lists.
 
 ### avatar
 
-The avatar value stored for this record.
+Avatar source:
+
+| Value | Source |
+|---:|---|
+| 0 | Default avatar |
+| 1 | WoW icon in `wowicon` |
+| 2 | Uploaded avatar in [account_avatars](db-account_avatars) |
 
 ### avatarborder
 
-The avatarborder value stored for this record.
+Selected avatar border style (`0`-`4`).
 
 ### wowicon
 
-iconname as avatar
+Icon name used when `avatar` is `1`.
 
 ### title
 
@@ -127,15 +142,27 @@ profiler - exclude bitmask
 
 ### userPerms
 
-bool isAdmin
+Whether the account has administrative permissions.
 
 ### status
 
-flag, see defines
+Account state:
+
+| Value | State |
+|---:|---|
+| 0 | No pending account action |
+| 1 | Awaiting account confirmation |
+| 2 | Recovering username |
+| 3 | Recovering password |
+| 4 | Changing email |
+| 5 | Changing password |
+| 6 | Changing username |
+| 7 | Account deletion pending |
+| 99 | Deleted account stub |
 
 ### statusTimer
 
-The status timer value stored for this record.
+Unix timestamp when the current temporary status expires; `0` when no timer is active.
 
 ### token
 

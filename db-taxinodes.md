@@ -32,7 +32,7 @@
 
 ### id
 
-The row identifier for this record.
+Taxi node ID from `TaxiNodes.dbc`.
 
 ### mapId
 
@@ -40,11 +40,11 @@ The map identifier for this record.
 
 ### mapX
 
-The map x value stored for this record.
+X coordinate on the map.
 
 ### mapY
 
-The map y value stored for this record.
+Y coordinate on the map.
 
 ### areaId
 
@@ -52,27 +52,44 @@ The area identifier for this record. References [zones.id](db-zones#id).
 
 ### areaX
 
-The area x value stored for this record.
+X coordinate within the area.
 
 ### areaY
 
-The area y value stored for this record.
+Y coordinate within the area.
 
 ### type
 
-The entity type or category for this record.
+Entity type for the flight master referenced by `typeId`:
+
+| Value | `typeId` identifies |
+|---|---|
+| `NPC` | A creature |
+| `GOBJECT` | A game object |
 
 ### typeId
 
-The identifier of the entity selected by type for this record.
+ID of the flight-master creature or game object selected by `type`.
 
 ### reactA
 
-The react a value stored for this record.
+Flight master's reaction toward Alliance characters:
+
+| Value | Reaction |
+|---|---|
+| -1 | Hostile |
+| 0 | Neutral |
+| 1 | Friendly |
 
 ### reactH
 
-The react h value stored for this record.
+Flight master's reaction toward Horde characters:
+
+| Value | Reaction |
+|---|---|
+| -1 | Hostile |
+| 0 | Neutral |
+| 1 | Friendly |
 
 ### name_locN
 

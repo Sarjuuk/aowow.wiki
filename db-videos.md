@@ -34,39 +34,39 @@ The row identifier for this record.
 
 ### type
 
-The entity type or category for this record.
+The entity type of the linked content; `typeId` is its record ID.
 
 ### typeId
 
-The identifier of the entity selected by type for this record.
+ID of the linked content record.
 
 ### userIdOwner
 
-The user id owner value stored for this record. References [account.id](db-account#id).
+Account that submitted the video. References [account.id](db-account#id).
 
 ### date
 
-The date or timestamp for this record.
+Unix timestamp when the video was submitted.
 
 ### videoId
 
-Identifier for the associated video record.
+YouTube video ID.
 
 ### pos
 
-The pos value stored for this record.
+Display order among videos linked to the same content.
 
 ### url
 
-preview thumb
+Preview thumbnail URL.
 
 ### width
 
-The width value stored for this record.
+Embedded player width in pixels.
 
 ### height
 
-The height value stored for this record.
+Embedded player height in pixels.
 
 ### name
 
@@ -78,15 +78,21 @@ The caption value stored for this record.
 
 ### status
 
-The status for this record.
+Moderation flags (CC_FLAG_* defines); combine the listed bits as needed:
+
+| Bit | Meaning |
+|---:|---|
+| `0x1` | Sticky |
+| `0x2` | Deleted |
+| `0x8` | Approved |
 
 ### userIdApprove
 
-The user id approve value stored for this record. References [account.id](db-account#id).
+Account that approved the video. References [account.id](db-account#id).
 
 ### userIdeDelete
 
-The user ide delete value stored for this record. References [account.id](db-account#id).
+Account that deleted the video. References [account.id](db-account#id).
 
 ## Indexes
 

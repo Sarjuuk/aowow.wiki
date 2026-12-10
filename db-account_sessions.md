@@ -27,27 +27,34 @@ PHPSESSID
 
 ### created
 
-The creation time for this record.
+Unix timestamp when the session was created.
 
 ### expires
 
-timestamp or 0 (never expires)
+Unix timestamp when the session expires; `0` means it does not expire.
 
 ### touched
 
-timestamp - last used
+Unix timestamp of the session's most recent activity.
 
 ### deviceInfo
 
-The device info value stored for this record.
+HTTP User-Agent string sent by the client.
 
 ### ip
 
-can change; just last used ip
+Most recently observed client IP address.
 
 ### status
 
-The status for this record.
+Session lifecycle state:
+
+| Value | Meaning |
+|---|---|
+| `ACTIVE` | Session can be used. |
+| `LOGOUT` | User signed out of this session. |
+| `FORCEDLOGOUT` | Session was ended by a forced or global sign-out. |
+| `EXPIRED` | Session passed its expiry time. |
 
 ## Indexes
 

@@ -19,11 +19,16 @@
 
 ### type
 
-The entity type or category for this record.
+Entity being rated:
+
+| Value | Entity |
+|---|---|
+| `COMMENT` | A comment |
+| `GUIDE` | A guide |
 
 ### entry
 
-The game-data record identifier for this record.
+ID of the comment or guide selected by `type`.
 
 ### userId
 
@@ -31,7 +36,12 @@ The owning account identifier for this record. References [account.id](db-accoun
 
 ### value
 
-Rating Set
+Rating submitted by the user. Valid values depend on `type`:
+
+| `type` | Stored values | Meaning |
+|---|---|---|
+| `COMMENT` | `-2`, `-1`, `1`, `2` | Negative values are downvotes; positive values are upvotes. Magnitude `2` is a supervote. |
+| `GUIDE` | `1`-`5` | Guide rating. A submitted `0` removes the rating instead of storing a row. |
 
 ## Indexes
 

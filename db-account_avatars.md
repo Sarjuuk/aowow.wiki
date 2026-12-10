@@ -1,6 +1,6 @@
 # account_avatars
 
-**Table purpose:** Account-related avatars data.
+**Table purpose:** Metadata for custom avatars uploaded by accounts; image files are stored separately.
 
 ## Manually collected data
 
@@ -22,31 +22,42 @@
 
 ### id
 
-The row identifier for this record.
+Unique avatar ID, also used in the generated image filename.
 
 ### userId
 
-The owning account identifier for this record. References [account.id](db-account#id).
+ID of the account that uploaded the avatar. References [account.id](db-account#id).
 
 ### name
 
-The name for this record.
+Avatar's display name.
 
 ### size
 
-The size value stored for this record.
+Size of the generated avatar file, in bytes.
 
 ### when
 
-The when value stored for this record.
+Upload time as a Unix timestamp in seconds.
 
 ### current
 
-The current value stored for this record.
+Whether the avatar is selected for the account:
+
+| Value | Meaning |
+|---:|---|
+| 0 | Not selected |
+| 1 | Selected |
 
 ### status
 
-The status for this record.
+Avatar moderation state. The pending and approved labels are marked as tentative in the application:
+
+| Value | State |
+|---:|---|
+| 0 | Pending (tentative) |
+| 1 | Approved (tentative) |
+| 2 | Rejected |
 
 ## Indexes
 

@@ -38,27 +38,43 @@ The owning account identifier for this record. References [account.id](db-accoun
 
 ### assigned
 
-The assigned value stored for this record.
+Account ID of the staff member assigned to the report; `0` means unassigned.
 
 ### status
 
-0:new; 1:solved; 2:rejected
+Report handling state:
+
+| Value | State |
+|---:|---|
+| 0 | New |
+| 1 | Solved |
+| 2 | Rejected |
 
 ### createDate
 
-The create date value stored for this record.
+Unix timestamp when the report was created.
 
 ### mode
 
-The mode for this record.
+Kind of content being reported:
+
+| Value | Content |
+|---:|---|
+| 0 | General |
+| 1 | Comment |
+| 2 | Forum post |
+| 3 | Screenshot |
+| 4 | Character profile |
+| 5 | Video |
+| 6 | Guide |
 
 ### reason
 
-The reason text for this record.
+Reason code; the available reasons depend on `mode`.
 
 ### subject
 
-The subject value stored for this record.
+ID of the reported content; interpretation depends on `mode`.
 
 ### ip
 
@@ -70,11 +86,11 @@ The description text for this record.
 
 ### userAgent
 
-The user agent value stored for this record.
+HTTP User-Agent string sent by the client.
 
 ### appName
 
-The app name value stored for this record.
+Name of the application that submitted the report.
 
 ### url
 

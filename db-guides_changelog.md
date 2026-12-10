@@ -37,7 +37,16 @@ The owning account identifier for this record. References [account.id](db-accoun
 
 ### status
 
-The status for this record.
+Guide state recorded in this revision:
+
+| Value | State |
+|---:|---|
+| 0 | No status change |
+| 1 | Draft |
+| 2 | Awaiting review |
+| 3 | Approved |
+| 4 | Rejected |
+| 5 | Archived |
 
 ### msg
 

@@ -19,15 +19,20 @@ The owning account identifier for this record. References [account.id](db-accoun
 
 ### type
 
-The entity type or category for this record.
+Entity type for the profiler entry identified by `typeId`.
 
 ### typeId
 
-The identifier of the entity selected by type for this record.
+ID of the entity selected by `type`.
 
 ### mode
 
-The mode for this record.
+Whether the entity is omitted from or explicitly included in profiler completion:
+
+| Value | Meaning |
+|---|---|
+| `EXCLUDE` | Omit this entity. |
+| `INCLUDE` | Include this entity. |
 
 ## Indexes
 

@@ -19,19 +19,24 @@
 
 ### id
 
-<0 not found in client files
+Sound file ID; negative IDs indicate that the client file was not found.
 
 ### file
 
-The file name or path for this record.
+Client sound file name.
 
 ### path
 
-in client
+Path to the sound file in the client data.
 
 ### type
 
-The entity type or category for this record.
+Audio format:
+
+| Value | Format |
+|---|---|
+| `OGG` | Ogg Vorbis |
+| `MP3` | MPEG audio |
 
 ## Indexes
 

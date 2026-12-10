@@ -30,27 +30,27 @@ The row identifier for this record.
 
 ### type
 
-The entity type or category for this record.
+The entity type of the linked content; `typeId` is its record ID.
 
 ### typeId
 
-The identifier of the entity selected by type for this record.
+ID of the linked content record.
 
 ### userIdOwner
 
-The user id owner value stored for this record. References [account.id](db-account#id).
+Account that submitted the screenshot. References [account.id](db-account#id).
 
 ### date
 
-The date or timestamp for this record.
+Unix timestamp when the screenshot was submitted.
 
 ### width
 
-The width value stored for this record.
+Image width in pixels.
 
 ### height
 
-The height value stored for this record.
+Image height in pixels.
 
 ### caption
 
@@ -58,15 +58,21 @@ The caption value stored for this record.
 
 ### status
 
-see defines.php - CC_FLAG_*
+Moderation flags (CC_FLAG_* define); combine the listed bits as needed:
+
+| Bit | Meaning |
+|---:|---|
+| `0x1` | Sticky |
+| `0x2` | Deleted |
+| `0x8` | Approved |
 
 ### userIdApprove
 
-The user id approve value stored for this record. References [account.id](db-account#id).
+Account that approved the screenshot. References [account.id](db-account#id).
 
 ### userIdDelete
 
-The user id delete value stored for this record. References [account.id](db-account#id).
+Account that deleted the screenshot. References [account.id](db-account#id).
 
 ## Indexes
 

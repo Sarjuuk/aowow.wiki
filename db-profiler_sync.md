@@ -38,7 +38,14 @@ The timestamp when the record was last updated. It is set on insert and updated 
 
 ### status
 
-The status for this record.
+Profiler sync state:
+
+| Value | State |
+|---:|---|
+| 1 | Waiting in the queue |
+| 2 | Being processed |
+| 3 | Ready |
+| 4 | Error |
 
 ### errorCode
 

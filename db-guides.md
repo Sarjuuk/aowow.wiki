@@ -71,7 +71,16 @@ The locale identifier for this record.
 
 ### status
 
-The status for this record.
+Publication state:
+
+| Value | State |
+|---:|---|
+| 0 | None |
+| 1 | Draft |
+| 2 | Awaiting review |
+| 3 | Approved |
+| 4 | Rejected |
+| 5 | Archived |
 
 ### rev
 
